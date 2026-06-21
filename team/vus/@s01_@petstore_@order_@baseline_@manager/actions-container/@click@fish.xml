@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="ClickFish" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="8a99dc0b-49d4-4a6f-ba1d-24b016a42353" weightsEnabled="false">
+    <weighted-embedded-action uid="1fb45d17-820f-4ee3-87b6-f3e78e064193"/>
+</basic-logical-action-container>

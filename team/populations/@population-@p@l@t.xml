@@ -1,0 +1,48 @@
+<population uid="Population-PLT">
+    <split cache="2" factor="5.0" virtualUserUid="S01_Petstore_Order_Baseline_Admin">
+        <browser-profile acceptEncoding="GZIP,DEFLATE,BROTLI"
+            connections="6" cookies="true" http2="true"
+            icon-name="chrome" name="Chrome 78.0" userAgent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/78.0.3904.108 Safari/537.36"/>
+        <wan-emulation-profile averageDownloadBandwidth="666Mbps"
+            averageDownloadLatency="0ms" averageDownloadPacketLoss="0%"
+            averageUploadBandwidth="666Mbps" averageUploadLatency="0ms"
+            averageUploadPacketLoss="0%" downloadBandwidth="1Gbps"
+            downloadLatency="0ms" downloadPacketLoss="0%"
+            isRadio="false" name="Gigabit Ethernet"
+            poorDownloadBandwidth="333Mbps" poorDownloadLatency="0ms"
+            poorDownloadPacketLoss="0%" poorUploadBandwidth="333Mbps"
+            poorUploadLatency="0ms" poorUploadPacketLoss="0%"
+            signalStrength="GOOD" uploadBandwidth="1Gbps"
+            uploadLatency="0ms" uploadPacketLoss="0%"/>
+    </split>
+    <split cache="2" factor="15.0" virtualUserUid="S01_Petstore_Order_Baseline_Manager">
+        <browser-profile acceptEncoding="GZIP,DEFLATE,BROTLI"
+            connections="4" cookies="true" http2="true"
+            name="browser.custom" userAgent="Mozilla/5.0 (iPad; CPU OS 11_2_1 like Mac OS X) AppleWebKit/604.4.7 (KHTML, like Gecko) Version/11.0 Mobile/15C153 Safari/604.1"/>
+        <wan-emulation-profile averageDownloadBandwidth="25Mbps"
+            averageDownloadLatency="0ms" averageDownloadPacketLoss="0%"
+            averageUploadBandwidth="20Mbps" averageUploadLatency="0ms"
+            averageUploadPacketLoss="0%" downloadBandwidth="45Mbps"
+            downloadLatency="0ms" downloadPacketLoss="0%" isRadio="true"
+            name="Wifi 802.11n" poorDownloadBandwidth="15Mbps"
+            poorDownloadLatency="0ms" poorDownloadPacketLoss="0%"
+            poorUploadBandwidth="12Mbps" poorUploadLatency="0ms"
+            poorUploadPacketLoss="1%" signalStrength="GOOD"
+            uploadBandwidth="40Mbps" uploadLatency="0ms" uploadPacketLoss="0%"/>
+    </split>
+    <split cache="2" factor="80.0" virtualUserUid="S01_Petstore_Order_Baseline_EndUser">
+        <browser-profile acceptEncoding="GZIP,DEFLATE,BROTLI"
+            connections="6" cookies="true" http2="true"
+            icon-name="iphone" name="iPhone 8" userAgent="Mozilla/5.0 (iPhone; CPU iPhone OS 11_0 like Mac OS X) AppleWebKit/604.1.34 (KHTML, like Gecko) Version/11.0 Mobile/15A5341f Safari/604.1"/>
+        <wan-emulation-profile averageDownloadBandwidth="38Mbps"
+            averageDownloadLatency="0ms" averageDownloadPacketLoss="0%"
+            averageUploadBandwidth="15Mbps" averageUploadLatency="0ms"
+            averageUploadPacketLoss="0%" downloadBandwidth="50Mbps"
+            downloadLatency="0ms" downloadPacketLoss="0%" isRadio="true"
+            name="5G" poorDownloadBandwidth="18Mbps"
+            poorDownloadLatency="10ms" poorDownloadPacketLoss="0%"
+            poorUploadBandwidth="6Mbps" poorUploadLatency="10ms"
+            poorUploadPacketLoss="0%" signalStrength="AVERAGE"
+            uploadBandwidth="24Mbps" uploadLatency="0ms" uploadPacketLoss="0%"/>
+    </split>
+</population>

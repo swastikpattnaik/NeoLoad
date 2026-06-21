@@ -1,0 +1,48 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/actions/Order.action" playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline/%resources%/recorded-artifacts/50f2abb6-240d-4dfb-95a6-c023389003bf.zip"
+    slaProfileEnabled="false" thinkTime="5957"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="50f2abb6-240d-4dfb-95a6-c023389003bf">
+    <embedded-action>ec4641ea-9b2b-405f-98a4-1eef7179a0c0</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_50f2abb6-240d-4dfb-95a6-c023389003bf.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html;charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/actions/Order.action"
+    path="/actions/Order.action" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline/%resources%/recorded-artifacts/50f2abb6-240d-4dfb-95a6-c023389003bf.zip"
+    recordedResponseCode="200"
+    refererUid="06595205-13da-4dd7-9182-9e9c979783e1"
+    responseSize="5334" serverUid="petstore.octoperf.com"
+    slaProfileEnabled="false" uid="ec4641ea-9b2b-405f-98a4-1eef7179a0c0" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_ec4641ea-9b2b-405f-98a4-1eef7179a0c0.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_ec4641ea-9b2b-405f-98a4-1eef7179a0c0.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="newOrderForm"
+        recordRawValue="" separator="=" value="" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="navigate"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Cart.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=E0CC370A9D7FA3DC99D9D82B98A3DB0C"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="upgrade-insecure-requests" value="1"/>
+    <header name="priority" value="u=0, i"/>
+    <header name="sec-fetch-user" value="?1"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="document"/>
+    <header name="accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:38:51 GMT&#xd;
+content-type: text/html;charset=UTF-8&#xd;
+content-length: 5334&#xd;
+content-language: en-US&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorContent="Proceed to Checkout"
+        extractorOccurence="14" extractorRegExp="false" htmlType="1"/>
+</http-action>

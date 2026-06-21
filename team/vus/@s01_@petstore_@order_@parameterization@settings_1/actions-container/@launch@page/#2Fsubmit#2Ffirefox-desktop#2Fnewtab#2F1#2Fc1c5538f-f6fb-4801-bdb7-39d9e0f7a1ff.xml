@@ -1,0 +1,535 @@
+<http-page enabled="false" executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/submit/firefox-desktop/newtab/1/c1c5538f-f6fb-4801-bdb7-39d9e0f7a1ff"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    slaProfileEnabled="false" thinkTime="81"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="61f52a13-0253-4372-9a24-23cbcadac43c">
+    <embedded-action>5bc74854-cf59-49fe-9788-cc0eaabdf2f1</embedded-action>
+    <embedded-action>2cd20fc0-8ad1-479d-a9e3-1899574115da</embedded-action>
+    <embedded-action>285a0c21-d964-4267-ab8d-01a952c97787</embedded-action>
+    <embedded-action>cd92829a-406b-4b77-a58b-20101a45ba86</embedded-action>
+    <embedded-action>3488c654-7fb9-42ea-96cd-cb301a0fd048</embedded-action>
+    <embedded-action>7d2f9bfd-5545-4ac2-9159-faa3db214030</embedded-action>
+    <embedded-action>60f1be3e-b2f6-4b0b-9ef0-446f26eb2539</embedded-action>
+    <embedded-action>0b3d6652-24bc-4a0f-b12b-18a520733bd1</embedded-action>
+    <embedded-action>3ec0db30-3cec-42fe-a34e-d856395ed9a4</embedded-action>
+    <embedded-action>f2086095-3c6e-4b66-90fb-4ca08b0f829d</embedded-action>
+    <embedded-action>0234a70c-2748-4910-a9aa-a44482669742</embedded-action>
+    <embedded-action>a05e223a-1cd6-4d42-b405-f115495bc032</embedded-action>
+    <embedded-action>796c9978-464a-4484-925d-4b900ea1c486</embedded-action>
+    <embedded-action>d5fa87ef-c002-4bdb-9466-8131923f23a8</embedded-action>
+    <embedded-action>9417ab90-b082-4086-a196-2fd45175924f</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_61f52a13-0253-4372-9a24-23cbcadac43c.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/css" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/css/jpetstore.css" path="/css/jpetstore.css"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="5973"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="5bc74854-cf59-49fe-9788-cc0eaabdf2f1" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_5bc74854-cf59-49fe-9788-cc0eaabdf2f1.css</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_5bc74854-cf59-49fe-9788-cc0eaabdf2f1.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=2"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="style"/>
+    <header name="accept" value="text/css,*/*;q=0.1"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: text/css&#xd;
+content-length: 5973&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"5973-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/svg+xml" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/logo-topbar.svg"
+    path="/images/logo-topbar.svg" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="16288"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="2cd20fc0-8ad1-479d-a9e3-1899574115da" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_2cd20fc0-8ad1-479d-a9e3-1899574115da.xml</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_2cd20fc0-8ad1-479d-a9e3-1899574115da.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/svg+xml&#xd;
+content-length: 16288&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"16288-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/gif" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/cart.gif" path="/images/cart.gif"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="285a0c21-d964-4267-ab8d-01a952c97787" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_285a0c21-d964-4267-ab8d-01a952c97787.gif</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_285a0c21-d964-4267-ab8d-01a952c97787.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/gif&#xd;
+content-length: 1660&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"1660-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/gif" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/separator.gif"
+    path="/images/separator.gif" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="cd92829a-406b-4b77-a58b-20101a45ba86" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_cd92829a-406b-4b77-a58b-20101a45ba86.gif</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_cd92829a-406b-4b77-a58b-20101a45ba86.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/gif&#xd;
+content-length: 46&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"46-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/gif" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/sm_fish.gif" path="/images/sm_fish.gif"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="3488c654-7fb9-42ea-96cd-cb301a0fd048" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_3488c654-7fb9-42ea-96cd-cb301a0fd048.gif</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_3488c654-7fb9-42ea-96cd-cb301a0fd048.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/gif&#xd;
+content-length: 271&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"271-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/gif" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/sm_dogs.gif" path="/images/sm_dogs.gif"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="7d2f9bfd-5545-4ac2-9159-faa3db214030" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_7d2f9bfd-5545-4ac2-9159-faa3db214030.gif</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_7d2f9bfd-5545-4ac2-9159-faa3db214030.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/gif&#xd;
+content-length: 306&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"306-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/gif" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/sm_reptiles.gif"
+    path="/images/sm_reptiles.gif" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="60f1be3e-b2f6-4b0b-9ef0-446f26eb2539" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_60f1be3e-b2f6-4b0b-9ef0-446f26eb2539.gif</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_60f1be3e-b2f6-4b0b-9ef0-446f26eb2539.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/gif&#xd;
+content-length: 398&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"398-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/gif" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/sm_cats.gif" path="/images/sm_cats.gif"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="0b3d6652-24bc-4a0f-b12b-18a520733bd1" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_0b3d6652-24bc-4a0f-b12b-18a520733bd1.gif</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_0b3d6652-24bc-4a0f-b12b-18a520733bd1.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/gif&#xd;
+content-length: 289&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"289-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/gif" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/sm_birds.gif" path="/images/sm_birds.gif"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="3ec0db30-3cec-42fe-a34e-d856395ed9a4" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_3ec0db30-3cec-42fe-a34e-d856395ed9a4.gif</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_3ec0db30-3cec-42fe-a34e-d856395ed9a4.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/gif&#xd;
+content-length: 251&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"251-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/gif" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/fish_icon.gif"
+    path="/images/fish_icon.gif" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="f2086095-3c6e-4b66-90fb-4ca08b0f829d" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_f2086095-3c6e-4b66-90fb-4ca08b0f829d.gif</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_f2086095-3c6e-4b66-90fb-4ca08b0f829d.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/gif&#xd;
+content-length: 439&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"439-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/gif" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/dogs_icon.gif"
+    path="/images/dogs_icon.gif" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="0234a70c-2748-4910-a9aa-a44482669742" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_0234a70c-2748-4910-a9aa-a44482669742.gif</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_0234a70c-2748-4910-a9aa-a44482669742.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/gif&#xd;
+content-length: 468&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"468-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/gif" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/cats_icon.gif"
+    path="/images/cats_icon.gif" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="a05e223a-1cd6-4d42-b405-f115495bc032" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_a05e223a-1cd6-4d42-b405-f115495bc032.gif</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_a05e223a-1cd6-4d42-b405-f115495bc032.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/gif&#xd;
+content-length: 408&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"408-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/gif" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/reptiles_icon.gif"
+    path="/images/reptiles_icon.gif" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="796c9978-464a-4484-925d-4b900ea1c486" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_796c9978-464a-4484-925d-4b900ea1c486.gif</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_796c9978-464a-4484-925d-4b900ea1c486.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/gif&#xd;
+content-length: 669&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"669-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/gif" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/birds_icon.gif"
+    path="/images/birds_icon.gif" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="d5fa87ef-c002-4bdb-9466-8131923f23a8" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_d5fa87ef-c002-4bdb-9466-8131923f23a8.gif</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_d5fa87ef-c002-4bdb-9466-8131923f23a8.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/gif&#xd;
+content-length: 471&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"471-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="1" contentType="image/gif" enabled="false"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/images/splash.gif" path="/images/splash.gif"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@parameterization@settings_1/%resources%/recorded-artifacts/61f52a13-0253-4372-9a24-23cbcadac43c.zip"
+    recordedResponseCode="200" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="9417ab90-b082-4086-a196-2fd45175924f" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_9417ab90-b082-4086-a196-2fd45175924f.gif</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_9417ab90-b082-4086-a196-2fd45175924f.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=5, i"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:34:52 GMT&#xd;
+content-type: image/gif&#xd;
+content-length: 36097&#xd;
+accept-ranges: bytes&#xd;
+etag: W/"36097-1670877034000"&#xd;
+last-modified: Mon, 12 Dec 2022 20:30:34 GMT&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

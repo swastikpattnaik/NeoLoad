@@ -1,0 +1,4 @@
+<variable-list name="p_Username" offset="1" order="3" policy="5" range="1" uid="d95ae560-2446-4178-a4be-58338bcf812f" whenOutOfValues="CYCLE_VALUES">
+<column name="username" number="0"/>
+<values><![CDATA[rO0ABXVyABRbW0xqYXZhLmxhbmcuU3RyaW5nOzJNCa2EMuRXAgAAeHAAAAABdXIAE1tMamF2YS5sYW5nLlN0cmluZzut0lbn6R17RwIAAHhwAAAAAXQABGpvam8=]]></values>
+</variable-list>

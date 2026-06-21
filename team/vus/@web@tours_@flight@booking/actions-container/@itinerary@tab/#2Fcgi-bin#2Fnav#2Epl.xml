@@ -1,0 +1,43 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/cgi-bin/nav.pl"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/d722f395-29e7-4a3f-ade6-724a5d110d0a.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="d722f395-29e7-4a3f-ade6-724a5d110d0a">
+    <embedded-action>f5059ae9-c347-4306-9d64-cc6d7d853c7d</embedded-action>
+</http-page>
+<http-action actionType="1" contentType="text/html; charset=ISO-8859-1"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/cgi-bin/nav.pl" path="/cgi-bin/nav.pl"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/d722f395-29e7-4a3f-ade6-724a5d110d0a.zip"
+    recordedResponseCode="200" responseSize="1482"
+    serverUid="192.168.1.20" slaProfileEnabled="false"
+    uid="f5059ae9-c347-4306-9d64-cc6d7d853c7d" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_02d98aba-13a3-42ef-8ba3-0d4ae688cb45.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_02d98aba-13a3-42ef-8ba3-0d4ae688cb45.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="page"
+        recordRawValue="menu" separator="=" value="menu" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="in"
+        recordRawValue="itinerary" separator="=" value="itinerary" valueMode="USE_VALUE"/>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate"/>
+    <header name="Accept-Language" value="en-IN,en-GB;q=0.9,en-US;q=0.8,en;q=0.7,hi;q=0.6,te;q=0.5"/>
+    <header name="Cookie" value="MSO=SID&amp;1782031022; MTUserInfo=firstName&amp;Jojo&amp;username&amp;jojo&amp;address2&amp;&amp;hash&amp;47&amp;expDate&amp;02%2F32&amp;creditCard&amp;1234%205678%209012&amp;address1&amp;&amp;lastName&amp;Bean%0A"/>
+    <header name="Host" value="192.168.1.20:1080"/>
+    <header name="Proxy-Connection" value="keep-alive"/>
+    <header name="Referer" value="http://192.168.1.20:1080/cgi-bin/welcome.pl?page=itinerary"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Sun, 21 Jun 2026 08:39:56 GMT&#xd;
+Server: Apache/2.2.21 (Win32)&#xd;
+Expires: Sat, 20 Jun 2026 08:39:56 GMT&#xd;
+Transfer-Encoding: chunked&#xd;
+Content-Type: text/html; charset=ISO-8859-1</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

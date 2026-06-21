@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="ReturnToMainMenu" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="27fa9af6-e9a3-4b96-92dd-f39ec5237fb1" weightsEnabled="false">
+    <weighted-embedded-action uid="9cd81101-b00e-40bc-96ab-1fcb373241bf"/>
+</basic-logical-action-container>

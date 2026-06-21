@@ -1,0 +1,41 @@
+<http-page enabled="false" executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/favicon.ico"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@value@parameter@randomization/%resources%/recorded-artifacts/1a8993bb-52bf-4af9-9406-52eeaa595b96.zip"
+    slaProfileEnabled="false" thinkTime="40"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="1a8993bb-52bf-4af9-9406-52eeaa595b96">
+    <embedded-action>8cb6a716-b179-4a6a-afd1-fd0bd6bb6f34</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_f27dcfeb-95d3-4619-b94a-65ca18b1e9c8.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html;charset=utf-8"
+    enabled="false" extractorInjectPathPolicy="2"
+    extractorPathPolicy="1" followRedirects="false"
+    generatedByClient="false" linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/favicon.ico" path="/favicon.ico" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@value@parameter@randomization/%resources%/recorded-artifacts/1a8993bb-52bf-4af9-9406-52eeaa595b96.zip"
+    recordedResponseCode="404" responseSize="762"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="8cb6a716-b179-4a6a-afd1-fd0bd6bb6f34" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_8eef4008-890e-443b-87ca-dbfea5423a22.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_8eef4008-890e-443b-87ca-dbfea5423a22.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="no-cors"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="priority" value="u=6"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="image"/>
+    <header name="accept" value="image/avif,image/webp,image/png,image/svg+xml,image/*;q=0.8,*/*;q=0.5"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 404&#xd;
+date: Thu, 15 Jan 2026 06:34:53 GMT&#xd;
+content-type: text/html;charset=utf-8&#xd;
+content-length: 762&#xd;
+content-language: en&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

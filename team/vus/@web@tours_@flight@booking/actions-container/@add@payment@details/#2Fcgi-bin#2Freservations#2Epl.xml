@@ -1,0 +1,178 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/cgi-bin/reservations.pl" playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/b1125fc1-29aa-40ee-b1aa-b9b6319cc059.zip"
+    slaProfileEnabled="false" thinkTime="9622"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="b1125fc1-29aa-40ee-b1aa-b9b6319cc059">
+    <embedded-action>32e09f82-d06f-4aa8-b692-33db34662c5a</embedded-action>
+    <embedded-action>635780c0-b135-4790-a23f-375c3de31c7c</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_c879a15c-0020-4516-8fa9-c373f22956d1.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html; charset=ISO-8859-1"
+    enabled="false" extractorInjectPathPolicy="2"
+    extractorPathPolicy="1" followRedirects="false"
+    generatedByClient="false" linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/cgi-bin/reservations.pl"
+    path="/cgi-bin/reservations.pl" postCharset="iso-8859-1"
+    postType="1"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/b1125fc1-29aa-40ee-b1aa-b9b6319cc059.zip"
+    recordedResponseCode="200"
+    refererUid="29f773c0-15a9-49e1-9e2f-8bdeacd333bd"
+    responseSize="2577" serverUid="192.168.1.20"
+    slaProfileEnabled="false" uid="32e09f82-d06f-4aa8-b692-33db34662c5a" useKeepAlive="false">
+    <binaryPostContentBase64><![CDATA[Zmlyc3ROYW1lPUpvam8mbGFzdE5hbWU9QmVhbiZhZGRyZXNzMT1GbGF0K05vLTEwMSUyQysxc3QrRmxvb3IlMkMrUGxvdCtuby4rMjkyJTJDK25lYXIrU3JpK1JhbWErSGlnaCtTY2hvb2wlMkMrQmxvY2stQSUyQytTcmkrUmFtK05hZ2FyJTJDK0tvbmRhcHVyJTJDK1RlbGFuZ2FuYSs1MDAwODQmYWRkcmVzczI9U3VyeWFuYWdhciZwYXNzMT1Kb2pvK0JlYW4mY3JlZGl0Q2FyZD0xMjM0KzU2NzgrOTAxMiZleHBEYXRlPTAyJTJGMzImc2F2ZUNDPW9uJm9sZENDT3B0aW9uPW9uJm51bVBhc3NlbmdlcnM9MSZzZWF0VHlwZT1CdXNpbmVzcyZzZWF0UHJlZj1XaW5kb3cmb3V0Ym91bmRGbGlnaHQ9NjQyJTNCODUzJTNCMDYlMkYyMiUyRjIwMjYmYWR2YW5jZURpc2NvdW50PTAmcmV0dXJuRmxpZ2h0PTQ2MyUzQjczOCUzQjA2JTJGMjMlMkYyMDI2JkpTRm9ybVN1Ym1pdD1vZmYmYnV5RmxpZ2h0cy54PTU0JmJ1eUZsaWdodHMueT0xNCYuY2dpZmllbGRzPXNhdmVDQw==]]></binaryPostContentBase64>
+    <responsePageFileDescription>recorded-responses/res_7e111f88-46b6-4638-83b8-d40784ff1e00.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_7e111f88-46b6-4638-83b8-d40784ff1e00.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="firstName"
+        recordRawValue="Jojo" separator="=" value="Jojo" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="lastName"
+        recordRawValue="Bean" separator="=" value="Bean" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="address1"
+        recordRawValue="Flat+No-101%2C+1st+Floor%2C+Plot+no.+292%2C+near+Sri+Rama+High+School%2C+Block-A%2C+Sri+Ram+Nagar%2C+Kondapur%2C+Telangana+500084"
+        separator="="
+        value="Flat No-101, 1st Floor, Plot no. 292, near Sri Rama High School, Block-A, Sri Ram Nagar, Kondapur, Telangana 500084" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="address2"
+        recordRawValue="Suryanagar" separator="=" value="Suryanagar" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="pass1"
+        recordRawValue="Jojo+Bean" separator="=" value="Jojo Bean" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="creditCard"
+        recordRawValue="1234+5678+9012" separator="="
+        value="1234 5678 9012" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="expDate"
+        recordRawValue="02%2F32" separator="=" value="02/32" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="saveCC"
+        recordRawValue="on" separator="=" value="on" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="oldCCOption"
+        recordRawValue="on" separator="=" value="on" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="numPassengers"
+        recordRawValue="1" separator="=" value="${p_PaxCount}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="seatType"
+        recordRawValue="Business" separator="="
+        value="${p_SeatType.SeatType}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="seatPref"
+        recordRawValue="Window" separator="="
+        value="${p_SeatPref.SeatPreference}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="outboundFlight"
+        recordRawValue="642%3B853%3B06%2F22%2F2026" separator="="
+        value="${c_OutboundFlight}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="advanceDiscount" recordRawValue="0" separator="="
+        value="0" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="returnFlight"
+        recordRawValue="463%3B738%3B06%2F23%2F2026" separator="="
+        value="${c_returnFlight}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="JSFormSubmit"
+        recordRawValue="off" separator="=" value="off" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="buyFlights.x"
+        recordRawValue="54" separator="=" value="54" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="buyFlights.y"
+        recordRawValue="14" separator="=" value="14" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name=".cgifields"
+        recordRawValue="saveCC" separator="=" value="saveCC" valueMode="USE_VALUE"/>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate"/>
+    <header name="Accept-Language" value="en-IN,en-GB;q=0.9,en-US;q=0.8,en;q=0.7,hi;q=0.6,te;q=0.5"/>
+    <header name="Cache-Control" value="max-age=0"/>
+    <header name="Cookie" value="MSO=SID&amp;1782031022; MTUserInfo=firstName&amp;Jojo&amp;address2&amp;&amp;username&amp;jojo&amp;hash&amp;47&amp;lastName&amp;Bean%0A&amp;address1&amp;&amp;creditCard&amp;1234%205678%209012&amp;expDate&amp;02%2F32%0A"/>
+    <header name="Host" value="192.168.1.20:1080"/>
+    <header name="Origin" value="http://192.168.1.20:1080"/>
+    <header name="Proxy-Connection" value="keep-alive"/>
+    <header name="Referer" value="http://192.168.1.20:1080/cgi-bin/reservations.pl"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"/>
+    <header name="Content-Type" value="application/x-www-form-urlencoded"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Sun, 21 Jun 2026 08:39:37 GMT&#xd;
+Server: Apache/2.2.21 (Win32)&#xd;
+Expires: Sat, 20 Jun 2026 08:39:37 GMT&#xd;
+Set-Cookie: MTUserInfo=firstName&amp;Jojo&amp;username&amp;jojo&amp;address2&amp;&amp;hash&amp;47&amp;expDate&amp;02%2F32&amp;creditCard&amp;1234%205678%209012&amp;address1&amp;&amp;lastName&amp;Bean%0A; path=/&#xd;
+Transfer-Encoding: chunked&#xd;
+Content-Type: text/html; charset=ISO-8859-1</responseHeaders>
+    <record-html-infos extractorOccurence="1" extractorRegExp="false" htmlType="2"/>
+</http-action>
+<http-action actionType="1" contentType="text/html; charset=ISO-8859-1"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/cgi-bin/reservations.pl"
+    path="/cgi-bin/reservations.pl" postCharset="iso-8859-1"
+    postType="4"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/b1125fc1-29aa-40ee-b1aa-b9b6319cc059.zip"
+    recordedResponseCode="200"
+    refererUid="29f773c0-15a9-49e1-9e2f-8bdeacd333bd"
+    responseSize="2577" serverUid="192.168.1.20"
+    slaProfileEnabled="false" uid="635780c0-b135-4790-a23f-375c3de31c7c" useKeepAlive="false">
+    <binaryPostContentBase64><![CDATA[Zmlyc3ROYW1lPUpvam8mbGFzdE5hbWU9QmVhbiZhZGRyZXNzMT1GbGF0K05vLTEwMSUyQysxc3QrRmxvb3IlMkMrUGxvdCtuby4rMjkyJTJDK25lYXIrU3JpK1JhbWErSGlnaCtTY2hvb2wlMkMrQmxvY2stQSUyQytTcmkrUmFtK05hZ2FyJTJDK0tvbmRhcHVyJTJDK1RlbGFuZ2FuYSs1MDAwODQmYWRkcmVzczI9U3VyeWFuYWdhciZwYXNzMT1Kb2pvK0JlYW4mY3JlZGl0Q2FyZD0xMjM0KzU2NzgrOTAxMiZleHBEYXRlPTAyJTJGMzImc2F2ZUNDPW9uJm9sZENDT3B0aW9uPW9uJm51bVBhc3NlbmdlcnM9MSZzZWF0VHlwZT1CdXNpbmVzcyZzZWF0UHJlZj1XaW5kb3cmb3V0Ym91bmRGbGlnaHQ9NjQyJTNCODUzJTNCMDYlMkYyMiUyRjIwMjYmYWR2YW5jZURpc2NvdW50PTAmcmV0dXJuRmxpZ2h0PTQ2MyUzQjczOCUzQjA2JTJGMjMlMkYyMDI2JkpTRm9ybVN1Ym1pdD1vZmYmYnV5RmxpZ2h0cy54PTU0JmJ1eUZsaWdodHMueT0xNCYuY2dpZmllbGRzPXNhdmVDQw==]]></binaryPostContentBase64>
+    <responsePageFileDescription>recorded-responses/res_53ca82a7-27fc-4fbf-ab13-ffd158f7a79a.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_53ca82a7-27fc-4fbf-ab13-ffd158f7a79a.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="firstName"
+        recordRawValue="Jojo" separator="=" value="Jojo" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="lastName"
+        recordRawValue="Bean" separator="=" value="Bean" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="address1"
+        recordRawValue="Flat+No-101%2C+1st+Floor%2C+Plot+no.+292%2C+near+Sri+Rama+High+School%2C+Block-A%2C+Sri+Ram+Nagar%2C+Kondapur%2C+Telangana+500084"
+        separator="="
+        value="Flat No-101, 1st Floor, Plot no. 292, near Sri Rama High School, Block-A, Sri Ram Nagar, Kondapur, Telangana 500084" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="address2"
+        recordRawValue="Suryanagar" separator="=" value="Suryanagar" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="creditCard"
+        recordRawValue="1234+5678+9012" separator="="
+        value="1234 5678 9012" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="expDate"
+        recordRawValue="02%2F32" separator="=" value="02/32" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="saveCC"
+        recordRawValue="on" separator="=" value="on" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="oldCCOption"
+        recordRawValue="on" separator="=" value="on" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="numPassengers"
+        recordRawValue="1" separator="=" value="${p_PaxCount}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="seatType"
+        recordRawValue="Business" separator="="
+        value="${p_SeatType.SeatType}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="seatPref"
+        recordRawValue="Window" separator="="
+        value="${p_SeatPref.SeatPreference}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="outboundFlight"
+        recordRawValue="642%3B853%3B06%2F22%2F2026" separator="="
+        value="${c_OutboundFlight}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="advanceDiscount" recordRawValue="0" separator="="
+        value="0" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="returnFlight"
+        recordRawValue="463%3B738%3B06%2F23%2F2026" separator="="
+        value="${c_returnFlight}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="JSFormSubmit"
+        recordRawValue="off" separator="=" value="off" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="buyFlights.x"
+        recordRawValue="54" separator="=" value="54" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="buyFlights.y"
+        recordRawValue="14" separator="=" value="14" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name=".cgifields"
+        recordRawValue="saveCC" separator="=" value="saveCC" valueMode="USE_VALUE"/>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate"/>
+    <header name="Accept-Language" value="en-IN,en-GB;q=0.9,en-US;q=0.8,en;q=0.7,hi;q=0.6,te;q=0.5"/>
+    <header name="Cache-Control" value="max-age=0"/>
+    <header name="Cookie" value="MSO=SID&amp;1782031022; MTUserInfo=firstName&amp;Jojo&amp;address2&amp;&amp;username&amp;jojo&amp;hash&amp;47&amp;lastName&amp;Bean%0A&amp;address1&amp;&amp;creditCard&amp;1234%205678%209012&amp;expDate&amp;02%2F32%0A"/>
+    <header name="Host" value="192.168.1.20:1080"/>
+    <header name="Origin" value="http://192.168.1.20:1080"/>
+    <header name="Proxy-Connection" value="keep-alive"/>
+    <header name="Referer" value="http://192.168.1.20:1080/cgi-bin/reservations.pl"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"/>
+    <header name="Content-Type" value="application/x-www-form-urlencoded"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Sun, 21 Jun 2026 08:39:37 GMT&#xd;
+Server: Apache/2.2.21 (Win32)&#xd;
+Expires: Sat, 20 Jun 2026 08:39:37 GMT&#xd;
+Set-Cookie: MTUserInfo=firstName&amp;Jojo&amp;username&amp;jojo&amp;address2&amp;&amp;hash&amp;47&amp;expDate&amp;02%2F32&amp;creditCard&amp;1234%205678%209012&amp;address1&amp;&amp;lastName&amp;Bean%0A; path=/&#xd;
+Transfer-Encoding: chunked&#xd;
+Content-Type: text/html; charset=ISO-8859-1</responseHeaders>
+    <record-html-infos extractorOccurence="1" extractorRegExp="false" htmlType="2"/>
+    <textPostContent><![CDATA[firstName=Jojo&lastName=Bean&address1=Flat+No-101%2C+1st+Floor%2C+Plot+no.+292%2C+near+Sri+Rama+High+School%2C+Block-A%2C+Sri+Ram+Nagar%2C+Kondapur%2C+Telangana+500084&address2=Suryanagar&${p_PaxBody}&creditCard=1234+5678+9012&expDate=02%2F32&saveCC=on&oldCCOption=on&numPassengers=${p_PaxCount}&seatType=${c_SeatType}&seatPref=${c_seatPref}&outboundFlight=${c_OutboundFlight}&advanceDiscount=0&returnFlight=${c_returnFlight}&JSFormSubmit=off&buyFlights.x=54&buyFlights.y=14&.cgifields=saveCC]]></textPostContent>
+</http-action>

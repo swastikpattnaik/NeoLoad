@@ -1,0 +1,121 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/actions/Order.action" playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@automatic@configuration/%resources%/recorded-artifacts/8ca16e7e-ae99-40a3-9a3c-25729a2adfe6.zip"
+    slaProfileEnabled="false" thinkTime="143275"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="8ca16e7e-ae99-40a3-9a3c-25729a2adfe6">
+    <embedded-action>a3924386-4aaf-4b9b-87f4-96a84fefc30a</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_8ca16e7e-ae99-40a3-9a3c-25729a2adfe6.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html;charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/actions/Order.action"
+    path="/actions/Order.action" postCharset="iso-8859-1" postType="1"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@automatic@configuration/%resources%/recorded-artifacts/8ca16e7e-ae99-40a3-9a3c-25729a2adfe6.zip"
+    recordedResponseCode="200"
+    refererUid="4c2793ff-b301-46e9-8ca2-9f29d7ac7393"
+    responseSize="4475" serverUid="petstore.octoperf.com"
+    slaProfileEnabled="false" uid="a3924386-4aaf-4b9b-87f4-96a84fefc30a" useKeepAlive="false">
+    <binaryPostContentBase64><![CDATA[b3JkZXIuY2FyZFR5cGU9VmlzYSZvcmRlci5jcmVkaXRDYXJkPTk5OSs5OTk5Kzk5OTkrOTk5OSZvcmRlci5leHBpcnlEYXRlPTEyJTJGMDMmb3JkZXIuYmlsbFRvRmlyc3ROYW1lPWFuYW5kJm9yZGVyLmJpbGxUb0xhc3ROYW1lPXZpcmFqJm9yZGVyLmJpbGxBZGRyZXNzMT1ndWR1ciZvcmRlci5iaWxsQWRkcmVzczI9TVMrVUNVUDAyLTIwNiZvcmRlci5iaWxsQ2l0eT1uZWxsb3JlJm9yZGVyLmJpbGxTdGF0ZT1BbmRocmErUHJhZGVzaCZvcmRlci5iaWxsWmlwPTAxMjMmb3JkZXIuYmlsbENvdW50cnk9SW5kaWEmbmV3T3JkZXI9Q29udGludWUmX3NvdXJjZVBhZ2U9SXYyUThOOVRGTFF1UHd5Nk9wb1lJaUpQbGpPb1gwMjdsM2k3LXlVQVlkaFRkN3lmdDdZbGllZ0kzM1F4Yl90Ujg1VHlXT2p5dGE3bEN0NzJrMFJNRTlFM01UckVmdjBpeHh4Q3JJUFlsV1klM0QmX19mcD1BRGFWcF9tNGIzUFdOa3B0TnhHbmtySWp1UDd4VV93VlBCZTNQd2gyTDVCTF83MFlKWnZuOUZXbjgydXo1VEw1WDRxR0ctZ1JmM1JlNGNkbmRuQ2ZRdi13SVFXazRybm04dUo1MkJ2VEtadE53Q05LbEZQSVVBJTNEJTNE]]></binaryPostContentBase64>
+    <responsePageFileDescription>recorded-responses/res_a3924386-4aaf-4b9b-87f4-96a84fefc30a.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_a3924386-4aaf-4b9b-87f4-96a84fefc30a.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.cardType" recordRawValue="Visa" separator="="
+        value="Visa" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.creditCard" recordRawValue="999+9999+9999+9999"
+        separator="=" value="999 9999 9999 9999" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.expiryDate" recordRawValue="12%2F03" separator="="
+        value="12/03" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billToFirstName" recordRawValue="anand"
+        separator="=" value="anand" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billToLastName" recordRawValue="viraj" separator="="
+        value="viraj" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billAddress1" recordRawValue="gudur" separator="="
+        value="gudur" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billAddress2" recordRawValue="MS+UCUP02-206"
+        separator="=" value="MS UCUP02-206" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billCity" recordRawValue="nellore" separator="="
+        value="nellore" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billState" recordRawValue="Andhra+Pradesh"
+        separator="=" value="Andhra Pradesh" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="order.billZip"
+        recordRawValue="0123" separator="=" value="0123" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billCountry" recordRawValue="India" separator="="
+        value="India" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="newOrder"
+        recordRawValue="Continue" separator="=" value="Continue" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="_sourcePage"
+        recordRawValue="Iv2Q8N9TFLQuPwy6OpoYIiJPljOoX027l3i7-yUAYdhTd7yft7YliegI33Qxb_tR85TyWOjyta7lCt72k0RME9E3MTrEfv0ixxxCrIPYlWY%3D"
+        separator="="
+        value="Iv2Q8N9TFLQuPwy6OpoYIiJPljOoX027l3i7-yUAYdhTd7yft7YliegI33Qxb_tR85TyWOjyta7lCt72k0RME9E3MTrEfv0ixxxCrIPYlWY=" valueMode="USE_EXTRACT">
+        <variable-extractor assertionOnNoMatch="true"
+            defaultValue="&lt;NOT FOUND>" displayMode="1"
+            endsWithSimple="" extractFromVarNameAdv=""
+            extractFromVarNameSimple="" extractType="0"
+            extractTypeAdv="0" extractTypeSimple="0" matchNumber="2"
+            matchNumberAdv="2" matchNumberSimple="1"
+            name="c_sourcePage2"
+            refererUid="4c2793ff-b301-46e9-8ca2-9f29d7ac7393"
+            regExp="\s[Nn][Aa][Mm][Ee]\s*=\s*[\&quot;']_sourcePage[\&quot;'][^>]*\s[vV][Aa][Ll][Uu][Ee]\s*=\s*[\&quot;'](.*?)[\&quot;']"
+            regExpAdv="\s[Nn][Aa][Mm][Ee]\s*=\s*[\&quot;']_sourcePage[\&quot;'][^>]*\s[vV][Aa][Ll][Uu][Ee]\s*=\s*[\&quot;'](.*?)[\&quot;']"
+            setDefaultValue="true" startsWithSimple="" template="$1$"
+            templateAdv="$1$" uid="ae15d4d4-27a5-4d0e-ae71-9713e4bbbebc" xpath="">
+            <variable-extractor-group extract="true" occurs="1"
+                pattern="" type="4"/>
+        </variable-extractor>
+    </parameter>
+    <parameter encodeName="true" encodeValue="true" name="__fp"
+        recordRawValue="ADaVp_m4b3PWNkptNxGnkrIjuP7xU_wVPBe3Pwh2L5BL_70YJZvn9FWn82uz5TL5X4qGG-gRf3Re4cdndnCfQv-wIQWk4rnm8uJ52BvTKZtNwCNKlFPIUA%3D%3D"
+        separator="="
+        value="ADaVp_m4b3PWNkptNxGnkrIjuP7xU_wVPBe3Pwh2L5BL_70YJZvn9FWn82uz5TL5X4qGG-gRf3Re4cdndnCfQv-wIQWk4rnm8uJ52BvTKZtNwCNKlFPIUA==" valueMode="USE_EXTRACT">
+        <variable-extractor assertionOnNoMatch="true"
+            defaultValue="&lt;NOT FOUND>" displayMode="1"
+            endsWithSimple="" extractFromVarNameAdv=""
+            extractFromVarNameSimple="" extractType="0"
+            extractTypeAdv="0" extractTypeSimple="0" matchNumber="2"
+            matchNumberAdv="2" matchNumberSimple="1" name="c_fp2"
+            refererUid="4c2793ff-b301-46e9-8ca2-9f29d7ac7393"
+            regExp="\s[Nn][Aa][Mm][Ee]\s*=\s*[\&quot;']__fp[\&quot;'][^>]*\s[vV][Aa][Ll][Uu][Ee]\s*=\s*[\&quot;'](.*?)[\&quot;']"
+            regExpAdv="\s[Nn][Aa][Mm][Ee]\s*=\s*[\&quot;']__fp[\&quot;'][^>]*\s[vV][Aa][Ll][Uu][Ee]\s*=\s*[\&quot;'](.*?)[\&quot;']"
+            setDefaultValue="true" startsWithSimple="" template="$1$"
+            templateAdv="$1$" uid="6d884388-8a72-49eb-878a-eba1c5a51771" xpath="">
+            <variable-extractor-group extract="true" occurs="1"
+                pattern="" type="4"/>
+        </variable-extractor>
+    </parameter>
+    <header name="sec-fetch-mode" value="navigate"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Order.action?newOrderForm="/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=E0CC370A9D7FA3DC99D9D82B98A3DB0C"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="origin" value="https://petstore.octoperf.com"/>
+    <header name="priority" value="u=0, i"/>
+    <header name="sec-fetch-user" value="?1"/>
+    <header name="accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"/>
+    <header name="te" value="trailers"/>
+    <header name="upgrade-insecure-requests" value="1"/>
+    <header name="content-type" value="application/x-www-form-urlencoded"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="document"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:41:15 GMT&#xd;
+content-type: text/html;charset=UTF-8&#xd;
+content-length: 4475&#xd;
+content-language: en-US&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorOccurence="2" extractorRegExp="false" htmlType="2"/>
+</http-action>

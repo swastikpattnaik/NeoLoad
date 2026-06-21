@@ -1,0 +1,39 @@
+<virtual-user errorPolicy="DO_NOTHING"
+    failedAssertionPolicy="DO_NOTHING" slaProfileEnabled="false"
+    type="LEGACY" uid="S01_Petstore_Order_Baseline_EndUser">
+    <init-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed once when the Virtual User starts.</description>
+    </init-container>
+    <actions-container clearUserIterationDataMode="AUTO"
+        element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements repeated until the Virtual User stops.</description>
+        <weighted-embedded-action uid="66d974d6-f427-4c3f-9bb3-fa5fc4143427"/>
+        <weighted-embedded-action uid="9fc9afdf-b378-462b-9e36-a4cd9cf9f62c"/>
+        <weighted-embedded-action uid="88f2c945-fbcf-457f-8527-bb8c4078106d"/>
+        <weighted-embedded-action uid="db7706a4-3f7d-4e1c-8116-01300cce7d2d"/>
+        <weighted-embedded-action uid="92f2da25-f1c6-4a75-a235-7bc3d4b45b3a"/>
+        <weighted-embedded-action uid="395fb7d3-be44-4346-8731-d56d2345b178"/>
+        <weighted-embedded-action uid="ee30cfa1-785c-4c79-a819-b10aa06c6839"/>
+        <weighted-embedded-action uid="0b49b777-e900-4409-b51f-5ff7a9ac1c7c"/>
+        <weighted-embedded-action uid="7754ffbe-4f8a-4007-b6d9-518fce9725e1"/>
+        <weighted-embedded-action uid="44cd9e6d-f744-4a9c-b4d7-e7b32da1b14b"/>
+        <weighted-embedded-action uid="d95a6735-7698-48d5-9f79-eafe04ff1600"/>
+        <weighted-embedded-action uid="f46b28e7-736a-4d13-8779-29865ba04f3d"/>
+        <weighted-embedded-action uid="b2fe6a88-333d-4d44-80c7-dcd0cb433e1f"/>
+        <weighted-embedded-action uid="b8d77cbd-c1c2-4e24-8b35-232492fe87d4"/>
+        <weighted-embedded-action uid="65701ed9-31e7-4680-bf3b-5b40be8e44e4"/>
+        <weighted-embedded-action uid="4e9108e2-491f-4c85-8e69-73c6587374f3"/>
+    </actions-container>
+    <end-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed before the Virtual User stops.</description>
+    </end-container>
+    <thinktime-policy thinkTimeMode="MODE_SIMPLE_THINK_TIME"
+        thinktimeFactorValue="100" thinktimePolicy="0"
+        thinktimeRangeValue="0" thinktimeValue="5000"/>
+</virtual-user>

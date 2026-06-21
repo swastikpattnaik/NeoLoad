@@ -1,0 +1,61 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/cgi-bin/login.pl"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/02677c01-5c0e-452e-aa83-4abfdae8bc60.zip"
+    slaProfileEnabled="false" thinkTime="7866"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="02677c01-5c0e-452e-aa83-4abfdae8bc60">
+    <embedded-action>664948a0-cee7-4a0b-a27a-ed694116ec9d</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_075bf27b-78f2-4c95-ac30-ea049289245f.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html; charset=ISO-8859-1"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/cgi-bin/login.pl" path="/cgi-bin/login.pl"
+    postCharset="iso-8859-1" postType="1"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/02677c01-5c0e-452e-aa83-4abfdae8bc60.zip"
+    recordedResponseCode="200"
+    refererUid="094c6d78-6bff-41b4-813d-a96b5a99dd6b" responseSize="481"
+    serverUid="192.168.1.20" slaProfileEnabled="false"
+    uid="664948a0-cee7-4a0b-a27a-ed694116ec9d" useKeepAlive="false">
+    <binaryPostContentBase64><![CDATA[dXNlclNlc3Npb249MTQ0MzUyLjQ1MjE2Njg2OUh0Y2ZWY1FwY2ZpRERERER0dGZmQXBISGZmZiZ1c2VybmFtZT1qb2pvJnBhc3N3b3JkPSR7QXV0b1Bhc3N3b3JkXzJ9JmxvZ2luLng9NDkmbG9naW4ueT0xNiZKU0Zvcm1TdWJtaXQ9b2Zm]]></binaryPostContentBase64>
+    <responsePageFileDescription>recorded-responses/res_2578984b-960b-42de-960d-955b3bfdb476.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_2578984b-960b-42de-960d-955b3bfdb476.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="userSession"
+        recordRawValue="144352.452166869HtcfVcQpcfiDDDDDttffApHHfff"
+        separator="=" value="${c_Usersession}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="username"
+        recordRawValue="jojo" separator="="
+        value="${p_Username.username}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="password"
+        recordRawValue="${AutoPassword_2}" separator="="
+        value="${p_Password}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="login.x"
+        recordRawValue="49" separator="=" value="49" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="login.y"
+        recordRawValue="16" separator="=" value="16" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="JSFormSubmit"
+        recordRawValue="off" separator="=" value="off" valueMode="USE_VALUE"/>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate"/>
+    <header name="Accept-Language" value="en-IN,en-GB;q=0.9,en-US;q=0.8,en;q=0.7,hi;q=0.6,te;q=0.5"/>
+    <header name="Cache-Control" value="max-age=0"/>
+    <header name="Content-Type" value="application/x-www-form-urlencoded"/>
+    <header name="Cookie" value="MSO=SID&amp;1782031022"/>
+    <header name="Host" value="192.168.1.20:1080"/>
+    <header name="Origin" value="http://192.168.1.20:1080"/>
+    <header name="Proxy-Connection" value="keep-alive"/>
+    <header name="Referer" value="http://192.168.1.20:1080/cgi-bin/nav.pl?in=home"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Sun, 21 Jun 2026 08:37:24 GMT&#xd;
+Server: Apache/2.2.21 (Win32)&#xd;
+Expires: 5s&#xd;
+Set-Cookie: MTUserInfo=firstName&amp;Jojo&amp;address2&amp;&amp;username&amp;jojo&amp;hash&amp;47&amp;lastName&amp;Bean%0A&amp;address1&amp;&amp;creditCard&amp;1234%205678%209012&amp;expDate&amp;02%2F32%0A; path=/&#xd;
+Transfer-Encoding: chunked&#xd;
+Content-Type: text/html; charset=ISO-8859-1</responseHeaders>
+    <record-html-infos extractorOccurence="1" extractorRegExp="false" htmlType="2"/>
+</http-action>

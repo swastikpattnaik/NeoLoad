@@ -1,0 +1,106 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/cgi-bin/reservations.pl" playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/2dc66853-30f2-4b4e-ad0d-e183106fc3cd.zip"
+    slaProfileEnabled="false" thinkTime="13633"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="2dc66853-30f2-4b4e-ad0d-e183106fc3cd">
+    <embedded-action>48751143-1fbe-4c1d-8512-c5552e0258cc</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_2e0f5bb8-018b-4c72-a064-d5a6d9a7c80a.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html; charset=ISO-8859-1"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/cgi-bin/reservations.pl"
+    path="/cgi-bin/reservations.pl" postCharset="iso-8859-1"
+    postType="1"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/2dc66853-30f2-4b4e-ad0d-e183106fc3cd.zip"
+    recordedResponseCode="200" responseSize="3610"
+    serverUid="192.168.1.20" slaProfileEnabled="false"
+    uid="48751143-1fbe-4c1d-8512-c5552e0258cc" useKeepAlive="false">
+    <binaryPostContentBase64><![CDATA[YWR2YW5jZURpc2NvdW50PTAmZGVwYXJ0PVNhbitGcmFuY2lzY28mZGVwYXJ0RGF0ZT0wNiUyRjIyJTJGMjAyNiZhcnJpdmU9UGFyaXMmcmV0dXJuRGF0ZT0wNiUyRjIzJTJGMjAyNiZudW1QYXNzZW5nZXJzPTEmcm91bmR0cmlwPW9uJnNlYXRQcmVmPVdpbmRvdyZzZWF0VHlwZT1CdXNpbmVzcyZmaW5kRmxpZ2h0cy54PTQxJmZpbmRGbGlnaHRzLnk9MTAmLmNnaWZpZWxkcz1yb3VuZHRyaXAmLmNnaWZpZWxkcz1zZWF0VHlwZSYuY2dpZmllbGRzPXNlYXRQcmVm]]></binaryPostContentBase64>
+    <responsePageFileDescription>recorded-responses/res_755bf541-f8fa-4f4d-87a2-ac0ae1c687fb.0.0.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_755bf541-f8fa-4f4d-87a2-ac0ae1c687fb.txt</requestContentFileDescription>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&quot;" extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="0" matchNumberAdv="1"
+        matchNumberSimple="0" name="c_OutboundFlight"
+        refererUid="edd2f469-12b9-4151-99d3-efeab235a7f3"
+        regExp="&lt;input type=&quot;radio&quot; name=&quot;outboundFlight&quot; value=&quot;(.*?)&quot;"
+        regExpAdv="" setDefaultValue="true"
+        startsWithSimple="&lt;input type=&quot;radio&quot; name=&quot;outboundFlight&quot; value=&quot;"
+        template="$1$" templateAdv="$1$"
+        uid="18b1209a-9ed5-41b8-a831-7ecff59289e0" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&quot;" extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="0" matchNumberAdv="1"
+        matchNumberSimple="0" name="c_returnFlight"
+        refererUid="edd2f469-12b9-4151-99d3-efeab235a7f3"
+        regExp="&lt;input type=&quot;radio&quot; name=&quot;returnFlight&quot; value=&quot;(.*?)&quot;"
+        regExpAdv="" setDefaultValue="true"
+        startsWithSimple="&lt;input type=&quot;radio&quot; name=&quot;returnFlight&quot; value=&quot;"
+        template="$1$" templateAdv="$1$"
+        uid="4f6bdc7f-af67-420f-84d7-b2453da877ad" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <parameter encodeName="true" encodeValue="true"
+        name="advanceDiscount" recordRawValue="0" separator="="
+        value="0" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="depart"
+        recordRawValue="San+Francisco" separator="="
+        value="${p_DepartureCity}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="departDate"
+        recordRawValue="06%2F22%2F2026" separator="="
+        value="${c_DepartureDate}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="arrive"
+        recordRawValue="Paris" separator="=" value="${p_ArrivalCity}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="returnDate"
+        recordRawValue="06%2F23%2F2026" separator="="
+        value="${c_ReturnDate}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="numPassengers"
+        recordRawValue="1" separator="=" value="${p_PaxCount}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="roundtrip"
+        recordRawValue="on" separator="=" value="on" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="seatPref"
+        recordRawValue="Window" separator="=" value="${c_seatPref}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="seatType"
+        recordRawValue="Business" separator="="
+        value="${p_SeatType.SeatType}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="findFlights.x"
+        recordRawValue="41" separator="=" value="41" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="findFlights.y"
+        recordRawValue="10" separator="=" value="10" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name=".cgifields"
+        recordRawValue="roundtrip" separator="=" value="roundtrip" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name=".cgifields"
+        recordRawValue="seatType" separator="=" value="seatType" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name=".cgifields"
+        recordRawValue="seatPref" separator="=" value="seatPref" valueMode="USE_VALUE"/>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate"/>
+    <header name="Accept-Language" value="en-IN,en-GB;q=0.9,en-US;q=0.8,en;q=0.7,hi;q=0.6,te;q=0.5"/>
+    <header name="Cache-Control" value="max-age=0"/>
+    <header name="Content-Type" value="application/x-www-form-urlencoded"/>
+    <header name="Cookie" value="MSO=SID&amp;1782031022; MTUserInfo=firstName&amp;Jojo&amp;address2&amp;&amp;username&amp;jojo&amp;hash&amp;47&amp;lastName&amp;Bean%0A&amp;address1&amp;&amp;creditCard&amp;1234%205678%209012&amp;expDate&amp;02%2F32%0A"/>
+    <header name="Host" value="192.168.1.20:1080"/>
+    <header name="Origin" value="http://192.168.1.20:1080"/>
+    <header name="Proxy-Connection" value="keep-alive"/>
+    <header name="Referer" value="http://192.168.1.20:1080/cgi-bin/reservations.pl?page=welcome"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Sun, 21 Jun 2026 08:38:48 GMT&#xd;
+Server: Apache/2.2.21 (Win32)&#xd;
+Expires: Sat, 20 Jun 2026 08:38:48 GMT&#xd;
+Transfer-Encoding: chunked&#xd;
+Content-Type: text/html; charset=ISO-8859-1</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

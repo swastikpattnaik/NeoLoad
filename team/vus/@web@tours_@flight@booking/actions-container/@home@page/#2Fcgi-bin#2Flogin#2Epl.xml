@@ -1,0 +1,41 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/cgi-bin/login.pl"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/0441340a-3491-4da2-89fa-960e23f3ef64.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="0441340a-3491-4da2-89fa-960e23f3ef64">
+    <embedded-action>c5c74926-679d-41bc-8d96-a13ab0cc7fe4</embedded-action>
+</http-page>
+<http-action actionType="1" contentType="text/html; charset=ISO-8859-1"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/cgi-bin/login.pl" path="/cgi-bin/login.pl"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/0441340a-3491-4da2-89fa-960e23f3ef64.zip"
+    recordedResponseCode="200" responseSize="918"
+    serverUid="192.168.1.20" slaProfileEnabled="false"
+    uid="c5c74926-679d-41bc-8d96-a13ab0cc7fe4" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_5bff16a5-bac6-4383-add1-c16b8c710429.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_5bff16a5-bac6-4383-add1-c16b8c710429.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="intro"
+        recordRawValue="true" separator="=" value="true" valueMode="USE_VALUE"/>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate"/>
+    <header name="Accept-Language" value="en-IN,en-GB;q=0.9,en-US;q=0.8,en;q=0.7,hi;q=0.6,te;q=0.5"/>
+    <header name="Cookie" value="MSO=SID&amp;1782031022; MTUserInfo=firstName&amp;Jojo&amp;username&amp;jojo&amp;address2&amp;&amp;hash&amp;47&amp;expDate&amp;02%2F32&amp;creditCard&amp;1234%205678%209012&amp;address1&amp;&amp;lastName&amp;Bean%0A"/>
+    <header name="Host" value="192.168.1.20:1080"/>
+    <header name="Proxy-Connection" value="keep-alive"/>
+    <header name="Referer" value="http://192.168.1.20:1080/cgi-bin/welcome.pl?page=menus"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Sun, 21 Jun 2026 08:40:04 GMT&#xd;
+Server: Apache/2.2.21 (Win32)&#xd;
+Expires: 5s&#xd;
+Transfer-Encoding: chunked&#xd;
+Content-Type: text/html; charset=ISO-8859-1</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

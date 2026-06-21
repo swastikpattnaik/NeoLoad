@@ -1,0 +1,1 @@
+<variable-random-string max-lenght="10" min-lenght="5" name="p_RandString" order="1" policy="1" random-seed="false" range="2" uid="c601d9ef-b392-4d88-9565-240fced3e063" whenOutOfValues="CYCLE_VALUES"/>

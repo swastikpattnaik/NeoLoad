@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="SearchFlights" pacingEnd="0" pacingMode="MODE_PACING_SIMPLE"
+    pacingStart="0" pacingValue="10" slaProfileEnabled="false"
+    uid="8b1874b7-3492-4ef4-9d10-f8ff8f757f7a" weightsEnabled="false">
+    <weighted-embedded-action uid="2dc66853-30f2-4b4e-ad0d-e183106fc3cd"/>
+</basic-logical-action-container>

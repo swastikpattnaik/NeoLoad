@@ -1,0 +1,88 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/actions/Order.action" playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@list@variable/%resources%/recorded-artifacts/b7742f91-9732-497f-af95-48f9b680131b.zip"
+    slaProfileEnabled="false" thinkTime="143275"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="b7742f91-9732-497f-af95-48f9b680131b">
+    <embedded-action>abfa5daa-9dfc-47c7-bace-721ecaf52001</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_3d540d65-3f8d-481a-a6fc-b463b9b1247a.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html;charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/actions/Order.action"
+    path="/actions/Order.action" postCharset="iso-8859-1" postType="1"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@list@variable/%resources%/recorded-artifacts/b7742f91-9732-497f-af95-48f9b680131b.zip"
+    recordedResponseCode="200"
+    refererUid="0b71b12c-8c18-498f-ac00-27faffa7dc16"
+    responseSize="4475" serverUid="petstore.octoperf.com"
+    slaProfileEnabled="false" uid="abfa5daa-9dfc-47c7-bace-721ecaf52001" useKeepAlive="false">
+    <binaryPostContentBase64><![CDATA[b3JkZXIuY2FyZFR5cGU9VmlzYSZvcmRlci5jcmVkaXRDYXJkPTk5OSs5OTk5Kzk5OTkrOTk5OSZvcmRlci5leHBpcnlEYXRlPTEyJTJGMDMmb3JkZXIuYmlsbFRvRmlyc3ROYW1lPWFuYW5kJm9yZGVyLmJpbGxUb0xhc3ROYW1lPXZpcmFqJm9yZGVyLmJpbGxBZGRyZXNzMT1ndWR1ciZvcmRlci5iaWxsQWRkcmVzczI9TVMrVUNVUDAyLTIwNiZvcmRlci5iaWxsQ2l0eT1uZWxsb3JlJm9yZGVyLmJpbGxTdGF0ZT1BbmRocmErUHJhZGVzaCZvcmRlci5iaWxsWmlwPTAxMjMmb3JkZXIuYmlsbENvdW50cnk9SW5kaWEmbmV3T3JkZXI9Q29udGludWUmX3NvdXJjZVBhZ2U9SXYyUThOOVRGTFF1UHd5Nk9wb1lJaUpQbGpPb1gwMjdsM2k3LXlVQVlkaFRkN3lmdDdZbGllZ0kzM1F4Yl90Ujg1VHlXT2p5dGE3bEN0NzJrMFJNRTlFM01UckVmdjBpeHh4Q3JJUFlsV1klM0QmX19mcD1BRGFWcF9tNGIzUFdOa3B0TnhHbmtySWp1UDd4VV93VlBCZTNQd2gyTDVCTF83MFlKWnZuOUZXbjgydXo1VEw1WDRxR0ctZ1JmM1JlNGNkbmRuQ2ZRdi13SVFXazRybm04dUo1MkJ2VEtadE53Q05LbEZQSVVBJTNEJTNE]]></binaryPostContentBase64>
+    <responsePageFileDescription>recorded-responses/res_1be2d2ed-63b4-4bc9-ae63-6b52faa15b41.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_1be2d2ed-63b4-4bc9-ae63-6b52faa15b41.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.cardType" recordRawValue="Visa" separator="="
+        value="Visa" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.creditCard" recordRawValue="999+9999+9999+9999"
+        separator="=" value="999 9999 9999 9999" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.expiryDate" recordRawValue="12%2F03" separator="="
+        value="12/03" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billToFirstName" recordRawValue="anand"
+        separator="=" value="anand" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billToLastName" recordRawValue="viraj" separator="="
+        value="viraj" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billAddress1" recordRawValue="gudur" separator="="
+        value="gudur" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billAddress2" recordRawValue="MS+UCUP02-206"
+        separator="=" value="MS UCUP02-206" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billCity" recordRawValue="nellore" separator="="
+        value="nellore" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billState" recordRawValue="Andhra+Pradesh"
+        separator="=" value="Andhra Pradesh" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="order.billZip"
+        recordRawValue="0123" separator="=" value="0123" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true"
+        name="order.billCountry" recordRawValue="India" separator="="
+        value="India" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="newOrder"
+        recordRawValue="Continue" separator="=" value="Continue" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="_sourcePage"
+        recordRawValue="Iv2Q8N9TFLQuPwy6OpoYIiJPljOoX027l3i7-yUAYdhTd7yft7YliegI33Qxb_tR85TyWOjyta7lCt72k0RME9E3MTrEfv0ixxxCrIPYlWY%3D"
+        separator="=" value="${c_SourcePage2}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="__fp"
+        recordRawValue="ADaVp_m4b3PWNkptNxGnkrIjuP7xU_wVPBe3Pwh2L5BL_70YJZvn9FWn82uz5TL5X4qGG-gRf3Re4cdndnCfQv-wIQWk4rnm8uJ52BvTKZtNwCNKlFPIUA%3D%3D"
+        separator="=" value="${c_fp2}" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="navigate"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Order.action?newOrderForm="/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="origin" value="https://petstore.octoperf.com"/>
+    <header name="priority" value="u=0, i"/>
+    <header name="sec-fetch-user" value="?1"/>
+    <header name="accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"/>
+    <header name="te" value="trailers"/>
+    <header name="upgrade-insecure-requests" value="1"/>
+    <header name="content-type" value="application/x-www-form-urlencoded"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="document"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:41:15 GMT&#xd;
+content-type: text/html;charset=UTF-8&#xd;
+content-length: 4475&#xd;
+content-language: en-US&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorOccurence="2" extractorRegExp="false" htmlType="2"/>
+</http-action>

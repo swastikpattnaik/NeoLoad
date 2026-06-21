@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="AddToCart" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="0b49b777-e900-4409-b51f-5ff7a9ac1c7c" weightsEnabled="false">
+    <weighted-embedded-action uid="bec133f8-d8c4-4a94-9b2d-585d8944b6be"/>
+</basic-logical-action-container>

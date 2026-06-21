@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="Signout" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="53a1fe44-9fc8-44e1-b592-90ea27a372ba" weightsEnabled="false">
+    <weighted-embedded-action uid="5e3e031d-3d6f-49ca-8ac2-152746dd3dc0"/>
+</basic-logical-action-container>

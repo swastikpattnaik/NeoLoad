@@ -1,0 +1,7 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="SignOff" pacingEnd="0" pacingMode="MODE_PACING_SIMPLE"
+    pacingStart="0" pacingValue="10" slaProfileEnabled="false"
+    uid="4da12624-b01b-4fcb-95ca-d239c86fb303" weightsEnabled="false">
+    <weighted-embedded-action uid="5167e8b5-89c8-4550-a060-4248056b998a"/>
+    <weighted-embedded-action uid="5442aa52-2cdd-41ed-bfe9-03e9cf628084"/>
+</basic-logical-action-container>

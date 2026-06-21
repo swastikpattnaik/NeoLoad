@@ -1,0 +1,63 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/actions/Catalog.action" playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@value@parameter@randomization/%resources%/recorded-artifacts/1306ad44-52fe-44ab-ac31-07adad6f7876.zip"
+    slaProfileEnabled="false" thinkTime="13774"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="1306ad44-52fe-44ab-ac31-07adad6f7876">
+    <embedded-action>fe0130bd-6827-46fc-896e-c7b576c08c73</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_f01a9cd1-7d36-4e00-9d57-a88edf75912a.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html;charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/actions/Catalog.action"
+    path="/actions/Catalog.action" postCharset="" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@value@parameter@randomization/%resources%/recorded-artifacts/1306ad44-52fe-44ab-ac31-07adad6f7876.zip"
+    recordedResponseCode="200" responseSize="4006"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="fe0130bd-6827-46fc-896e-c7b576c08c73" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_cab91cf0-5acf-415b-abdc-cce71f6a9442.0.0.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_cab91cf0-5acf-415b-abdc-cce71f6a9442.txt</requestContentFileDescription>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&quot;>" extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="0" matchNumberAdv="1"
+        matchNumberSimple="0" name="c_ItemID"
+        refererUid="fe0130bd-6827-46fc-896e-c7b576c08c73"
+        regExp="&lt;a href=&quot;/actions/Catalog\.action\?viewItem=&amp;amp;itemId=(.*?)&quot;>"
+        regExpAdv="" setDefaultValue="true"
+        startsWithSimple="&lt;a href=&quot;/actions/Catalog.action?viewItem=&amp;amp;itemId="
+        template="$1$" templateAdv="$1$"
+        uid="12eb6ee9-5a61-46b2-acc2-8d91c693f0c9" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <parameter encodeName="true" encodeValue="true" name="viewProduct"
+        recordRawValue="" separator="=" value="" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="productId"
+        recordRawValue="FI-SW-01" separator="=" value="${c_ProductID}" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="navigate"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Catalog.action?viewCategory=&amp;categoryId=${c_CategoryID}"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="upgrade-insecure-requests" value="1"/>
+    <header name="priority" value="u=0, i"/>
+    <header name="sec-fetch-user" value="?1"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="document"/>
+    <header name="accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:37:38 GMT&#xd;
+content-type: text/html;charset=UTF-8&#xd;
+content-length: 4006&#xd;
+content-language: en-US&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorContent="FI-SW-01"
+        extractorOccurence="12" extractorRegExp="false" htmlType="1"/>
+</http-action>

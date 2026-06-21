@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="LaunchPage" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="a3cdd163-20f4-4f00-b899-d269d4b3dab1" weightsEnabled="false">
+    <weighted-embedded-action uid="273463b0-bfe9-4cf1-9135-b12f26280072"/>
+    <weighted-embedded-action uid="61f52a13-0253-4372-9a24-23cbcadac43c"/>
+    <weighted-embedded-action uid="71c7ecc9-efb6-4b6e-ae79-5b93b2db549c"/>
+</basic-logical-action-container>

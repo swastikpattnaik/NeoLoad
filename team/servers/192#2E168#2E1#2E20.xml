@@ -1,0 +1,4 @@
+<http-server hostname="192.168.1.20" port="1080" ssl="false"
+    uid="192.168.1.20" urlrewriting-argument-name=""
+    urlrewriting-enabled="false" urlrewriting-path-extension="false"
+    urlrewriting-path-not-equals="false" urlrewriting-path-separator=";"/>

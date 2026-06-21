@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="AddPaymentDetails" pacingEnd="0"
+    pacingMode="MODE_PACING_SIMPLE" pacingStart="0" pacingValue="10"
+    slaProfileEnabled="false" uid="2d26f6c1-7f15-4dce-9252-658793841aa3" weightsEnabled="false">
+    <weighted-embedded-action uid="b1125fc1-29aa-40ee-b1aa-b9b6319cc059"/>
+</basic-logical-action-container>

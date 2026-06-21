@@ -1,0 +1,16 @@
+# Project description file
+
+project.name=Tutorial
+project.version=8.8
+project.original.version=8.8
+product.name=NeoLoad
+product.original.name=NeoLoad
+ssh.trustUnknownHosts.MONITORS=false
+monitor.tls.insecure=false
+product.original.version=2023.3.0
+project.is-open-test-settings-after-upload=false
+project.id=5805fa9a-4ec3-4b37-a3b0-651b7979ec2d
+project.config.path=config.zip
+project.config.storage=ZIP
+team.server.enabled=true
+team.server.project=/swastikpattnaik/NeoLoad.git

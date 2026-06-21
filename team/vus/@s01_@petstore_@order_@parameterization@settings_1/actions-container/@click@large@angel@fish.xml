@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="ClickLargeAngelFish" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="4de0b512-cdb1-4088-a10e-41394a64ad65" weightsEnabled="false">
+    <weighted-embedded-action uid="9ff89eeb-d704-42a6-bddd-735b59b3db20"/>
+</basic-logical-action-container>

@@ -1,0 +1,93 @@
+<scenario postMonitoringTime="-1" preMonitoringTime="-1"
+    slaProfileEnabled="false" traceVariables="true" uid="SC-SpikeTest" virtualUsersStates="true">
+    <!--****** POPULATION POLICY ******-->
+    <population-policy name="UserParameters_Population">
+        <duration-policy-entry iterations="1" time="5400" timeUnit="0" type="2"/>
+        <volume-policy-entry>
+            <custom-volume-policy iteration="10" maxUsers="300" totalLength="5400">
+                <custom-load-node iteration="0" position="0" time="0" users="0"/>
+                <custom-load-node iteration="0" position="1" time="0" users="0"/>
+                <custom-load-node iteration="0" position="2" time="300" users="100"/>
+                <custom-load-node iteration="0" position="3" time="300" users="100"/>
+                <custom-load-node iteration="0" position="4" time="300" users="100"/>
+                <custom-load-node iteration="0" position="5" time="300" users="100"/>
+                <custom-load-node iteration="0" position="6" time="300" users="100"/>
+                <custom-load-node iteration="0" position="7" time="300" users="100"/>
+                <custom-load-node iteration="0" position="8" time="303" users="100"/>
+                <custom-load-node iteration="0" position="9" time="1200" users="100"/>
+                <custom-load-node iteration="0" position="10"
+                    time="1260" users="200"/>
+                <custom-load-node iteration="0" position="11"
+                    time="1320" users="100"/>
+                <custom-load-node iteration="0" position="12"
+                    time="2220" users="100"/>
+                <custom-load-node iteration="0" position="13"
+                    time="2220" users="100"/>
+                <custom-load-node iteration="0" position="14"
+                    time="2280" users="250"/>
+                <custom-load-node iteration="0" position="15"
+                    time="3180" users="250"/>
+                <custom-load-node iteration="0" position="16"
+                    time="3240" users="100"/>
+                <custom-load-node iteration="0" position="17"
+                    time="4140" users="100"/>
+                <custom-load-node iteration="0" position="18"
+                    time="4140" users="100"/>
+                <custom-load-node iteration="0" position="19"
+                    time="4260" users="300"/>
+                <custom-load-node iteration="0" position="20"
+                    time="4380" users="100"/>
+                <custom-load-node iteration="0" position="21"
+                    time="5100" users="100"/>
+                <custom-load-node iteration="0" position="22"
+                    time="5100" users="100"/>
+                <custom-load-node iteration="0" position="23"
+                    time="5100" users="100"/>
+                <custom-load-node iteration="0" position="24"
+                    time="5111" users="99"/>
+            </custom-volume-policy>
+        </volume-policy-entry>
+        <start-stop-policy-entry start-delay="0" start-type="0"
+            stop-delay="60000" stop-type="0"/>
+        <runtime-policy continueOnError="true" thinktimePolicy="0"
+            thinktimeValue="5000" vuStartDelay="0" vuStartMode="0"/>
+        <!--****** POPULATION LG HOSTS ******-->
+        <lg-hosts>
+            <lg-host-entry>$zoneID=Default zone;$lgID=localhost:7100</lg-host-entry>
+        </lg-hosts>
+    </population-policy>
+    <!--****** DASHBOARDS  ******-->
+    <!--****** END DASHBOARDS  ******-->
+    <!--****** START DATA FILTERS  ******-->
+    <!--****** END DATA FILTERS  ******-->
+    <!--****** START RENDEZ-VOUS POLICIES  ******-->
+    <!--****** END RENDEZ-VOUS POLICIES  ******-->
+    <!--****** START DEBUG POLICY ******-->
+    <debug-policy mode="0"/>
+    <!--****** END DEBUG POLICY ******-->
+    <!--****** START VU STATES ******-->
+    <!--****** END VU STATES ******-->
+    <!--****** START EXCLUSION FILTER ******-->
+    <request-path-exclusion-filter isEnabled="false">
+        <regexps>
+            <regexp>.*\.jpg</regexp>
+            <regexp>.*\.jpeg</regexp>
+            <regexp>.*\.gif</regexp>
+            <regexp>.*\.png</regexp>
+            <regexp>.*\.bmp</regexp>
+            <regexp>.*\.css</regexp>
+            <regexp>.*\.js</regexp>
+            <regexp>.*\.swf</regexp>
+            <regexp>.*\.ico</regexp>
+            <regexp>.*\.jar</regexp>
+            <regexp>.*\.class</regexp>
+            <regexp>.*\.properties</regexp>
+        </regexps>
+    </request-path-exclusion-filter>
+    <!--****** END  EXCLUSION FILTER ******-->
+    <!--****** START DYNATRACE MONITORING ******-->
+    <dynatrace-monitoring/>
+    <!--****** END  DYNATRACE MONITORING ******-->
+    <!--****** START TRACE VARIABLES ******-->
+    <!--****** END TRACE VARIABLES ******-->
+</scenario>

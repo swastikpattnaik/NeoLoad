@@ -1,0 +1,125 @@
+<http-page enabled="false" executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/webtours/"
+    playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/9d17f746-bd4f-4335-ad54-f394277fb972.zip"
+    slaProfileEnabled="false" thinkTime="11705"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="9d17f746-bd4f-4335-ad54-f394277fb972">
+    <embedded-action>7941dcf7-2964-4815-a208-62bc4e254173</embedded-action>
+    <embedded-action>ac5a641f-e8ce-4b8f-8c0c-76be247e6b63</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_3443cae6-dbe5-4386-806c-1b8973360714.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/webtours/" path="/webtours/" postType="6"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/9d17f746-bd4f-4335-ad54-f394277fb972.zip"
+    recordedResponseCode="200" responseSize="366"
+    serverUid="192.168.1.20" slaProfileEnabled="false"
+    uid="7941dcf7-2964-4815-a208-62bc4e254173" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_fc547d1d-eafb-440f-90b3-63668b0a287b.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_fc547d1d-eafb-440f-90b3-63668b0a287b.txt</requestContentFileDescription>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate"/>
+    <header name="Accept-Language" value="en-IN,en-GB;q=0.9,en-US;q=0.8,en;q=0.7,hi;q=0.6,te;q=0.5"/>
+    <header name="Cache-Control" value="max-age=0"/>
+    <header name="Cookie" value="MSO=SID&amp;1782030987"/>
+    <header name="Host" value="192.168.1.20:1080"/>
+    <header name="If-Modified-Since" value="Sat, 28 Mar 2026 16:38:54 GMT"/>
+    <header name="If-None-Match" value="&quot;1700000003b1eb-16e-64e1840d9b0ed&quot;"/>
+    <header name="Proxy-Connection" value="keep-alive"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Sun, 21 Jun 2026 08:36:39 GMT&#xd;
+Server: Apache/2.2.21 (Win32)&#xd;
+Last-Modified: Sat, 28 Mar 2026 16:38:54 GMT&#xd;
+ETag: "1700000003b1eb-16e-64e1840d9b0ed"&#xd;
+Accept-Ranges: bytes&#xd;
+Content-Length: 366&#xd;
+Content-Type: text/html</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/cgi-bin/welcome.pl_1" playRequestsSequentially="false"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="ac5a641f-e8ce-4b8f-8c0c-76be247e6b63">
+    <embedded-action>1a849f15-3005-4229-82e3-6cf4819e4575</embedded-action>
+    <embedded-action>fc0569da-68d0-43d2-a3f7-37001c4b63f2</embedded-action>
+</http-page>
+<http-action actionType="1" contentType="text/html; charset=ISO-8859-1"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/cgi-bin/welcome.pl" path="/cgi-bin/welcome.pl"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/9d17f746-bd4f-4335-ad54-f394277fb972.zip"
+    recordedResponseCode="200" responseSize="686"
+    serverUid="192.168.1.20" slaProfileEnabled="false"
+    uid="1a849f15-3005-4229-82e3-6cf4819e4575" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_44ab528a-b82d-4e0c-bce5-e396b15227af.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_44ab528a-b82d-4e0c-bce5-e396b15227af.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="signOff"
+        recordRawValue="true" separator="=" value="true" valueMode="USE_VALUE"/>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate"/>
+    <header name="Accept-Language" value="en-IN,en-GB;q=0.9,en-US;q=0.8,en;q=0.7,hi;q=0.6,te;q=0.5"/>
+    <header name="Cookie" value="MSO=SID&amp;1782030987"/>
+    <header name="Host" value="192.168.1.20:1080"/>
+    <header name="Proxy-Connection" value="keep-alive"/>
+    <header name="Referer" value="http://192.168.1.20:1080/webtours/"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Sun, 21 Jun 2026 08:36:39 GMT&#xd;
+Server: Apache/2.2.21 (Win32)&#xd;
+Set-Cookie: MSO=SID&amp;1782030999; path=/&#xd;
+Set-Cookie: MTUserInfo=; path=/; expires=Sat, 20-Jun-2026 08:36:39 GMT&#xd;
+Transfer-Encoding: chunked&#xd;
+Content-Type: text/html; charset=ISO-8859-1</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false" name="/cgi-bin/nav.pl"
+    playRequestsSequentially="false" slaProfileEnabled="false"
+    thinkTime="0" thinkTimeMode="MODE_SIMPLE_THINK_TIME"
+    thinkTimeRangeEnd="" thinkTimeRangeStart="" uid="fc0569da-68d0-43d2-a3f7-37001c4b63f2">
+    <embedded-action>e3f62d1b-0fcc-4e6a-987f-04e7879e5646</embedded-action>
+</http-page>
+<http-action actionType="1" contentType="text/html; charset=ISO-8859-1"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/cgi-bin/nav.pl" path="/cgi-bin/nav.pl"
+    postType="6"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/9d17f746-bd4f-4335-ad54-f394277fb972.zip"
+    recordedResponseCode="200" responseSize="1486"
+    serverUid="192.168.1.20" slaProfileEnabled="false"
+    uid="e3f62d1b-0fcc-4e6a-987f-04e7879e5646" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_e7706faf-6669-4d1b-bdd4-3c8ac40dc378.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_e7706faf-6669-4d1b-bdd4-3c8ac40dc378.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="in"
+        recordRawValue="home" separator="=" value="home" valueMode="USE_VALUE"/>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate"/>
+    <header name="Accept-Language" value="en-IN,en-GB;q=0.9,en-US;q=0.8,en;q=0.7,hi;q=0.6,te;q=0.5"/>
+    <header name="Cookie" value="MSO=SID&amp;1782030999"/>
+    <header name="Host" value="192.168.1.20:1080"/>
+    <header name="Proxy-Connection" value="keep-alive"/>
+    <header name="Referer" value="http://192.168.1.20:1080/cgi-bin/welcome.pl?signOff=true"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Sun, 21 Jun 2026 08:36:39 GMT&#xd;
+Server: Apache/2.2.21 (Win32)&#xd;
+Expires: Sat, 20 Jun 2026 08:36:39 GMT&#xd;
+Transfer-Encoding: chunked&#xd;
+Content-Type: text/html; charset=ISO-8859-1</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

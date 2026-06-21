@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="UpdateCart" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="780290e8-4cd3-4ab8-b12e-a6d3ec22b220" weightsEnabled="false">
+    <weighted-embedded-action uid="9bd9a89a-04cd-4102-8ae4-bbaf3e14085f"/>
+</basic-logical-action-container>

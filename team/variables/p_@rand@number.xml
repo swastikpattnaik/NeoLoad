@@ -1,0 +1,1 @@
+<variable-random-number max-value="100" min-value="50" name="p_RandNumber" order="1" policy="1" random-seed="false" range="2" uid="51437316-b07e-4c6c-9bba-4a91a025ae63" whenOutOfValues="CYCLE_VALUES"/>

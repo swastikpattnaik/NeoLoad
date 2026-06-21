@@ -1,0 +1,125 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/cgi-bin/reservations.pl" playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/bc4e3a59-268b-4473-809c-e3e439bb544e.zip"
+    slaProfileEnabled="false" thinkTime="0"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="bc4e3a59-268b-4473-809c-e3e439bb544e">
+    <embedded-action>9ae702cd-f5ad-4ef3-8936-f72235834310</embedded-action>
+</http-page>
+<http-action actionType="1" contentType="text/html; charset=ISO-8859-1"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/cgi-bin/reservations.pl"
+    path="/cgi-bin/reservations.pl" postCharset="" postType="6"
+    recordedArtifactZipFileName="team/vus/@web@tours_@flight@booking/%resources%/recorded-artifacts/bc4e3a59-268b-4473-809c-e3e439bb544e.zip"
+    recordedResponseCode="200" responseSize="4246"
+    serverUid="192.168.1.20" slaProfileEnabled="false"
+    uid="9ae702cd-f5ad-4ef3-8936-f72235834310" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_2bebb976-1291-4819-a3cb-e0229e5ed4be.0.0.0.0.0.0.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_2bebb976-1291-4819-a3cb-e0229e5ed4be.txt</requestContentFileDescription>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="1" endsWithSimple=""
+        extractFromVarNameAdv="" extractFromVarNameSimple=""
+        extractType="0" extractTypeAdv="0" extractTypeSimple="0"
+        matchNumber="-1" matchNumberAdv="-1" matchNumberSimple="1"
+        name="c_DepartureCity"
+        refererUid="7b5cb42b-b886-4b26-a6a6-53de379066b7"
+        regExp="&lt;option ([Ss][Ee][Ll][Ee][Cc][Tt][Ee][Dd]\s*=\s*&quot;[Ss][Ee][Ll][Ee][Cc][Tt][Ee][Dd]&quot;\s+)*value=&quot;([A-Za-z\s*]{1,15})"
+        regExpAdv="&lt;option ([Ss][Ee][Ll][Ee][Cc][Tt][Ee][Dd]\s*=\s*&quot;[Ss][Ee][Ll][Ee][Cc][Tt][Ee][Dd]&quot;\s+)*value=&quot;([A-Za-z\s*]{1,15})"
+        setDefaultValue="true" startsWithSimple="" template="$2$"
+        templateAdv="$2$" uid="478a8491-b080-4ade-8528-ed25d4605fc3" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="1" endsWithSimple=""
+        extractFromVarNameAdv="" extractFromVarNameSimple=""
+        extractType="0" extractTypeAdv="0" extractTypeSimple="0"
+        matchNumber="-1" matchNumberAdv="-1" matchNumberSimple="1"
+        name="c_ArrivalCity"
+        refererUid="7b5cb42b-b886-4b26-a6a6-53de379066b7"
+        regExp="&lt;option ([Ss][Ee][Ll][Ee][Cc][Tt][Ee][Dd]\s*=\s*&quot;[Ss][Ee][Ll][Ee][Cc][Tt][Ee][Dd]&quot;\s+)*value=&quot;([A-Za-z\s*]{1,15})"
+        regExpAdv="&lt;option ([Ss][Ee][Ll][Ee][Cc][Tt][Ee][Dd]\s*=\s*&quot;[Ss][Ee][Ll][Ee][Cc][Tt][Ee][Dd]&quot;\s+)*value=&quot;([A-Za-z\s*]{1,15})"
+        setDefaultValue="true" startsWithSimple="" template="$2$"
+        templateAdv="$2$" uid="478a8491-b080-4ade-8528-ed25d4605fc3" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&quot; size=&quot;10&quot; maxlength=&quot;10&quot; />"
+        extractFromVarNameAdv="" extractFromVarNameSimple=""
+        extractType="0" extractTypeAdv="0" extractTypeSimple="0"
+        matchNumber="1" matchNumberAdv="1" matchNumberSimple="1"
+        name="c_DepartureDate"
+        refererUid="7b5cb42b-b886-4b26-a6a6-53de379066b7"
+        regExp="Departure Date :&lt;/td> &lt;td>&lt;input type=&quot;text&quot; name=&quot;departDate&quot; value=&quot;(.*?)&quot; size=&quot;10&quot; maxlength=&quot;10&quot; />"
+        regExpAdv="" setDefaultValue="true"
+        startsWithSimple="Departure Date :&lt;/td> &lt;td>&lt;input type=&quot;text&quot; name=&quot;departDate&quot; value=&quot;"
+        template="$1$" templateAdv="$1$"
+        uid="161635ff-f91d-4372-abc3-cdf2e42f8846" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&quot; size=&quot;10&quot; maxlength=&quot;10&quot; />"
+        extractFromVarNameAdv="" extractFromVarNameSimple=""
+        extractType="0" extractTypeAdv="0" extractTypeSimple="0"
+        matchNumber="1" matchNumberAdv="1" matchNumberSimple="1"
+        name="c_ReturnDate"
+        refererUid="7b5cb42b-b886-4b26-a6a6-53de379066b7"
+        regExp="Return Date :&lt;/td> &lt;td>&lt;input type=&quot;text&quot; name=&quot;returnDate&quot; value=&quot;(.*?)&quot; size=&quot;10&quot; maxlength=&quot;10&quot; />"
+        regExpAdv="" setDefaultValue="true"
+        startsWithSimple="Return Date :&lt;/td> &lt;td>&lt;input type=&quot;text&quot; name=&quot;returnDate&quot; value=&quot;"
+        template="$1$" templateAdv="$1$"
+        uid="b26fe32c-f4d7-4ce9-a23d-7cbc61751527" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&quot;" extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="0" matchNumberAdv="1"
+        matchNumberSimple="0" name="c_seatPref"
+        refererUid="7b5cb42b-b886-4b26-a6a6-53de379066b7"
+        regExp="&lt;input type=&quot;radio&quot; name=&quot;seatPref&quot; value=&quot;(.*?)&quot;"
+        regExpAdv="" setDefaultValue="true"
+        startsWithSimple="&lt;input type=&quot;radio&quot; name=&quot;seatPref&quot; value=&quot;"
+        template="$1$" templateAdv="$1$"
+        uid="47b4535c-3bb1-4983-8223-4dc1581eb3fe" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0"
+        endsWithSimple="&quot;" extractFromVarNameAdv=""
+        extractFromVarNameSimple="" extractType="0" extractTypeAdv="0"
+        extractTypeSimple="0" matchNumber="0" matchNumberAdv="1"
+        matchNumberSimple="0" name="c_SeatType"
+        refererUid="9ae702cd-f5ad-4ef3-8936-f72235834310"
+        regExp="&lt;input type=&quot;radio&quot; name=&quot;seatType&quot; value=&quot;(.*?)&quot;"
+        regExpAdv="" setDefaultValue="true"
+        startsWithSimple="&lt;input type=&quot;radio&quot; name=&quot;seatType&quot; value=&quot;"
+        template="$1$" templateAdv="$1$"
+        uid="842322b3-22d6-4532-b1cf-57aec0617323" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <parameter encodeName="true" encodeValue="true" name="page"
+        recordRawValue="welcome" separator="=" value="welcome" valueMode="USE_VALUE"/>
+    <header name="Accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7"/>
+    <header name="Accept-Encoding" value="gzip, deflate"/>
+    <header name="Accept-Language" value="en-IN,en-GB;q=0.9,en-US;q=0.8,en;q=0.7,hi;q=0.6,te;q=0.5"/>
+    <header name="Cookie" value="MSO=SID&amp;1782031022; MTUserInfo=firstName&amp;Jojo&amp;address2&amp;&amp;username&amp;jojo&amp;hash&amp;47&amp;lastName&amp;Bean%0A&amp;address1&amp;&amp;creditCard&amp;1234%205678%209012&amp;expDate&amp;02%2F32%0A"/>
+    <header name="Host" value="192.168.1.20:1080"/>
+    <header name="Proxy-Connection" value="keep-alive"/>
+    <header name="Referer" value="http://192.168.1.20:1080/cgi-bin/welcome.pl?page=search"/>
+    <header name="Upgrade-Insecure-Requests" value="1"/>
+    <header name="User-Agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36"/>
+    <responseHeaders>HTTP/1.1 200 OK&#xd;
+Date: Sun, 21 Jun 2026 08:38:17 GMT&#xd;
+Server: Apache/2.2.21 (Win32)&#xd;
+Expires: Sat, 20 Jun 2026 08:38:17 GMT&#xd;
+Transfer-Encoding: chunked&#xd;
+Content-Type: text/html; charset=ISO-8859-1</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

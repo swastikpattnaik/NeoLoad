@@ -1,0 +1,4 @@
+<variable-list name="p_SeatType" offset="1" order="2" policy="5" range="1" uid="d83f07b1-78d2-4631-a12d-5d9e5f7000e3" whenOutOfValues="CYCLE_VALUES">
+<column name="SeatType" number="0"/>
+<values><![CDATA[rO0ABXVyABRbW0xqYXZhLmxhbmcuU3RyaW5nOzJNCa2EMuRXAgAAeHAAAAADdXIAE1tMamF2YS5sYW5nLlN0cmluZzut0lbn6R17RwIAAHhwAAAAAXQACEJ1c2luZXNzdXEAfgACAAAAAXQABUZpcnN0dXEAfgACAAAAAXQABUNvYWNo]]></values>
+</variable-list>

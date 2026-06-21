@@ -1,0 +1,1 @@
+<variable-random-number max-value="5" min-value="1" name="p_PaxCount" order="1" policy="5" random-seed="false" range="2" uid="b8f94811-2812-4db8-9c14-df1161f0bb28" whenOutOfValues="CYCLE_VALUES"/>

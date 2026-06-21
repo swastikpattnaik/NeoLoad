@@ -1,0 +1,11 @@
+City,State,Country
+Austin, Texas, United States
+Toronto, Ontario, Canada
+Sydney, New South Wales, Australia
+Munich, Bavaria, Germany
+Kyoto, Kyoto Prefecture, Japan
+Cape Town, Western Cape, South Africa
+São Paulo, São Paulo, Brazil
+Barcelona, Catalonia, Spain
+Mumbai, Maharashtra, India
+Auckland, Auckland Region, New Zealand

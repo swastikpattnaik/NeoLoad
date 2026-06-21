@@ -1,0 +1,52 @@
+<lg-host browserBasedSupport="true" citrixSupport="false"
+    hostname="localhost:7100" loadWeight="1" sapSupport="true"
+    standalone="false" supportWANEmulation="false"
+    uid="3bc54828-fdcc-476a-a0f4-72f43cbfbfe5" version="2023.3.2;build=20250807-63">
+    <!--****** LG NETWORK INTERFACES ******-->
+    <lg-networkiface description="Intel(R) Wi-Fi 6E AX211 160MHz"
+        enabled="false" isLoopBack="false" name="wlan1">
+        <!--****** LG ADDRESSES ******-->
+        <lg-address enabled="false" hostname="yogapro7isipu">
+            <ip value="192.168.1.20"/>
+        </lg-address>
+        <lg-address enabled="false" hostname="2401:4900:8fd2:9f5d:8c67:6961:623f:1673">
+            <ip value="2401:4900:8fd2:9f5d:8c67:6961:623f:1673"/>
+        </lg-address>
+        <lg-address enabled="false" hostname="2401:4900:8fd2:9f5d:a7b7:4a4b:3fd6:c7fb">
+            <ip value="2401:4900:8fd2:9f5d:a7b7:4a4b:3fd6:c7fb"/>
+        </lg-address>
+        <lg-address enabled="false" hostname="fe80:0:0:0:b5e3:d6d7:902b:3092%wlan1">
+            <ip value="fe80:0:0:0:b5e3:d6d7:902b:3092%wlan1"/>
+        </lg-address>
+        <!--****** END LG ADDRESSES ******-->
+    </lg-networkiface>
+    <lg-networkiface description="Software Loopback Interface 1"
+        enabled="false" isLoopBack="true" name="lo">
+        <!--****** LG ADDRESSES ******-->
+        <lg-address enabled="false" hostname="127.0.0.1">
+            <ip value="127.0.0.1"/>
+        </lg-address>
+        <lg-address enabled="false" hostname="0:0:0:0:0:0:0:1">
+            <ip value="0:0:0:0:0:0:0:1"/>
+        </lg-address>
+        <!--****** END LG ADDRESSES ******-->
+    </lg-networkiface>
+    <lg-networkiface
+        description="Bluetooth Device (Personal Area Network)"
+        enabled="false" isLoopBack="false" name="eth3">
+        <!--****** LG ADDRESSES ******-->
+        <lg-address enabled="false" hostname="fe80:0:0:0:5a7e:71ff:9431:7fa1%eth3">
+            <ip value="fe80:0:0:0:5a7e:71ff:9431:7fa1%eth3"/>
+        </lg-address>
+        <!--****** END LG ADDRESSES ******-->
+    </lg-networkiface>
+    <lg-networkiface
+        description="Microsoft Wi-Fi Direct Virtual Adapter"
+        enabled="false" isLoopBack="false" name="wlan2">
+        <!--****** LG ADDRESSES ******-->
+        <lg-address enabled="false" hostname="fe80:0:0:0:510f:87b9:3d73:9b72%wlan2">
+            <ip value="fe80:0:0:0:510f:87b9:3d73:9b72%wlan2"/>
+        </lg-address>
+        <!--****** END LG ADDRESSES ******-->
+    </lg-networkiface>
+</lg-host>

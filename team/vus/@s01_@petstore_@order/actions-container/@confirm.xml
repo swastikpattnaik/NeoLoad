@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="Confirm" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="578f27af-c184-4436-92fe-bdc1b9aaeb5e" weightsEnabled="false">
+    <weighted-embedded-action uid="04c453a2-f279-4700-8f66-3bbbf3f5a050"/>
+</basic-logical-action-container>

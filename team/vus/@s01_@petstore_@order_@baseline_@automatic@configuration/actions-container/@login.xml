@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="Login" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="620f10be-af6d-435c-935e-8c3e740a012e" weightsEnabled="false">
+    <weighted-embedded-action uid="b712e0c7-d1ce-4225-a4a1-7b53b42bcd29"/>
+</basic-logical-action-container>

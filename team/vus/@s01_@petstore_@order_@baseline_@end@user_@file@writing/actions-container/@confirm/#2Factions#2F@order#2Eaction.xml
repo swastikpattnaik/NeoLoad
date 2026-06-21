@@ -1,0 +1,63 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/actions/Order.action" playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@end@user_@file@writing/%resources%/recorded-artifacts/fde59541-cc9a-4d17-b86e-e8969fa600eb.zip"
+    slaProfileEnabled="false" thinkTime="9750"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="fde59541-cc9a-4d17-b86e-e8969fa600eb">
+    <embedded-action>c3eb935d-1a3f-4351-8873-629327b06535</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_135f1d59-9e55-475e-a30d-3b408eafcbc6.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html;charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/actions/Order.action"
+    path="/actions/Order.action" postCharset="" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@end@user_@file@writing/%resources%/recorded-artifacts/fde59541-cc9a-4d17-b86e-e8969fa600eb.zip"
+    recordedResponseCode="200" responseSize="5175"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="c3eb935d-1a3f-4351-8873-629327b06535" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_73984fba-a59e-46f3-9c28-58e39393787c.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_73984fba-a59e-46f3-9c28-58e39393787c.txt</requestContentFileDescription>
+    <variable-extractor assertionOnNoMatch="true"
+        defaultValue="&lt;NOT FOUND>" displayMode="0" endsWithSimple=""
+        extractFromVarNameAdv="" extractFromVarNameSimple=""
+        extractType="0" extractTypeAdv="0" extractTypeSimple="0"
+        matchNumber="1" matchNumberAdv="1" matchNumberSimple="1"
+        name="c_OrderID"
+        refererUid="fc4e53d9-38df-4482-9e4f-ac4d6ce00d77"
+        regExp="&lt;th align=&quot;center&quot; colspan=&quot;2&quot;>Order #(.*)"
+        regExpAdv="" setDefaultValue="true"
+        startsWithSimple="&lt;th align=&quot;center&quot; colspan=&quot;2&quot;>Order #"
+        template="$1$" templateAdv="$1$"
+        uid="2926c38a-e6f0-40af-9a92-db07320d2f58" xpath="">
+        <variable-extractor-group extract="true" occurs="1" pattern="" type="4"/>
+    </variable-extractor>
+    <parameter encodeName="true" encodeValue="true" name="newOrder"
+        recordRawValue="" separator="=" value="" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="confirmed"
+        recordRawValue="true" separator="=" value="true" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="navigate"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Order.action"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="upgrade-insecure-requests" value="1"/>
+    <header name="priority" value="u=0, i"/>
+    <header name="sec-fetch-user" value="?1"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="document"/>
+    <header name="accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:41:25 GMT&#xd;
+content-type: text/html;charset=UTF-8&#xd;
+content-length: 5175&#xd;
+content-language: en-US&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorContent="Confirm"
+        extractorOccurence="12" extractorRegExp="false" htmlType="1"/>
+</http-action>

@@ -1,0 +1,4 @@
+<variable-list name="p_SeatPref" offset="1" order="2" policy="5" range="1" uid="45452d3f-aba3-44cb-b02c-3a603c4ee919" whenOutOfValues="CYCLE_VALUES">
+<column name="SeatPreference" number="0"/>
+<values><![CDATA[rO0ABXVyABRbW0xqYXZhLmxhbmcuU3RyaW5nOzJNCa2EMuRXAgAAeHAAAAADdXIAE1tMamF2YS5sYW5nLlN0cmluZzut0lbn6R17RwIAAHhwAAAAAXQABUFpc2xldXEAfgACAAAAAXQABldpbmRvd3VxAH4AAgAAAAF0AAROb25l]]></values>
+</variable-list>

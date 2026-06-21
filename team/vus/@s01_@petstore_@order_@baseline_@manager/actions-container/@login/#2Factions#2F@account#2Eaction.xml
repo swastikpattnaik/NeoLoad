@@ -1,0 +1,95 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/actions/Account.action" playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@manager/%resources%/recorded-artifacts/e0d47ff7-1684-4baa-b493-3c36e6f8a2d3.zip"
+    slaProfileEnabled="false" thinkTime="37334"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="e0d47ff7-1684-4baa-b493-3c36e6f8a2d3">
+    <embedded-action>7b75c1bc-03e5-45c2-be23-288b112c46b9</embedded-action>
+    <embedded-action>db8c2a85-0df3-4731-9429-abb32057414e</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_25245735-70d7-46f3-bd6a-d19b870fa51c.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" extractorInjectPathPolicy="2"
+    extractorPathPolicy="1" followRedirects="false"
+    generatedByClient="false" linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="POST" name="/actions/Account.action"
+    path="/actions/Account.action" postCharset="iso-8859-1" postType="1"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@manager/%resources%/recorded-artifacts/e0d47ff7-1684-4baa-b493-3c36e6f8a2d3.zip"
+    recordedResponseCode="302" responseSize="0"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="7b75c1bc-03e5-45c2-be23-288b112c46b9" useKeepAlive="false">
+    <binaryPostContentBase64><![CDATA[dXNlcm5hbWU9am9qbyZwYXNzd29yZD0ke0F1dG9QYXNzd29yZF8xfSZzaWdub249TG9naW4mX3NvdXJjZVBhZ2U9QjZFU2lVaWxZLVgzMlNOOTF2b1EwU0V3d0dkTklDbEJLdFA0QzNzUzlRR2hqUkUyYXUwT1lfOFlJTXJCMTRjeE9rSFpSclpMZmotVnFwYXVIVTkzeURvODdzb28tY2szMGhBcEpXcXctNTAlM0QmX19mcD1LWlNQcTdCQU5YOVlSYUZjX25WeVprYjZaelE5V0NnbWJma1pOeWNoQlA4TUVGWUZuUmZ6SXFWelNTQkI4Zmxf]]></binaryPostContentBase64>
+    <responsePageFileDescription>recorded-responses/res_7b75c1bc-03e5-45c2-be23-288b112c46b9</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_4cc780d2-aa4f-47fc-ae15-c2205acbca82.txt</requestContentFileDescription>
+    <parameter encodeName="true" encodeValue="true" name="username"
+        recordRawValue="jojo" separator="=" value="${p_Users.UserName}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="password"
+        recordRawValue="${AutoPassword_1}" separator="="
+        value="${p_Users.Password}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="signon"
+        recordRawValue="Login" separator="=" value="Login" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="_sourcePage"
+        recordRawValue="B6ESiUilY-X32SN91voQ0SEwwGdNIClBKtP4C3sS9QGhjRE2au0OY_8YIMrB14cxOkHZRrZLfj-VqpauHU93yDo87soo-ck30hApJWqw-50%3D"
+        separator="=" value="${c_SourcePage1}" valueMode="USE_VALUE"/>
+    <parameter encodeName="true" encodeValue="true" name="__fp"
+        recordRawValue="KZSPq7BANX9YRaFc_nVyZkb6ZzQ9WCgmbfkZNychBP8MEFYFnRfzIqVzSSBB8fl_"
+        separator="=" value="${c_fp1}" valueMode="USE_VALUE"/>
+    <header name="sec-fetch-mode" value="navigate"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Account.action;jsessionid=${c_JSESSIONID1}?signonForm="/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="origin" value="https://petstore.octoperf.com"/>
+    <header name="priority" value="u=0, i"/>
+    <header name="sec-fetch-user" value="?1"/>
+    <header name="accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"/>
+    <header name="te" value="trailers"/>
+    <header name="upgrade-insecure-requests" value="1"/>
+    <header name="content-type" value="application/x-www-form-urlencoded"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="document"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 302&#xd;
+date: Thu, 15 Jan 2026 06:36:13 GMT&#xd;
+Content-Length: 0&#xd;
+location: /actions/Catalog.action&#xd;
+content-language: en-US&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>
+<http-action actionType="2" contentType="text/html;charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/actions/Catalog.action"
+    path="/actions/Catalog.action" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@manager/%resources%/recorded-artifacts/e0d47ff7-1684-4baa-b493-3c36e6f8a2d3.zip"
+    recordedResponseCode="200"
+    refererUid="7b75c1bc-03e5-45c2-be23-288b112c46b9"
+    responseSize="4906" serverUid="petstore.octoperf.com"
+    slaProfileEnabled="false" uid="db8c2a85-0df3-4731-9429-abb32057414e" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_ff564c4a-1df3-4eb4-8c0c-88822a199269.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_ff564c4a-1df3-4eb4-8c0c-88822a199269.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="navigate"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Account.action;jsessionid=${c_JSESSIONID1}?signonForm="/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="upgrade-insecure-requests" value="1"/>
+    <header name="priority" value="u=0, i"/>
+    <header name="sec-fetch-user" value="?1"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="document"/>
+    <header name="accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:36:13 GMT&#xd;
+content-type: text/html;charset=UTF-8&#xd;
+content-length: 4906&#xd;
+content-language: en-US&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

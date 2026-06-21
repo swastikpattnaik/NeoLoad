@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="ItineraryTab" pacingEnd="0" pacingMode="MODE_PACING_SIMPLE"
+    pacingStart="0" pacingValue="10" slaProfileEnabled="false"
+    uid="e53881af-ffd7-452f-85ba-024961a3b5e1" weightsEnabled="false">
+    <weighted-embedded-action uid="a425381a-a057-4823-ac7b-de83eb240801"/>
+    <weighted-embedded-action uid="d722f395-29e7-4a3f-ade6-724a5d110d0a"/>
+    <weighted-embedded-action uid="a3c97917-50cd-4e62-900d-ad04f6404466"/>
+</basic-logical-action-container>

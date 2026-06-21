@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="ClickAngelFish" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="0a437dc4-21fb-4c24-b6bf-d81746cc548d" weightsEnabled="false">
+    <weighted-embedded-action uid="4ba20199-121d-4160-8a89-e6e2e403c753"/>
+</basic-logical-action-container>

@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="FlightsTab" pacingEnd="0" pacingMode="MODE_PACING_SIMPLE"
+    pacingStart="0" pacingValue="10" slaProfileEnabled="false"
+    uid="05dc4140-b25f-4f23-85a4-4b63a232d0d1" weightsEnabled="false">
+    <weighted-embedded-action uid="05d49986-25b8-4fb9-ab4b-e339090c48b8"/>
+    <weighted-embedded-action uid="38950aa7-1701-46c4-bca8-5daf7f45b71d"/>
+    <weighted-embedded-action uid="bc4e3a59-268b-4473-809c-e3e439bb544e"/>
+</basic-logical-action-container>

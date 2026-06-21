@@ -1,0 +1,44 @@
+<http-page executeResourcesDynamically="false"
+    forceEncodingForDynamicResources="false"
+    name="/actions/Catalog.action" playRequestsSequentially="false"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@value@parameter@randomization/%resources%/recorded-artifacts/195e90ab-b3c1-40dc-8719-b8d5abfef062.zip"
+    slaProfileEnabled="false" thinkTime="15469"
+    thinkTimeMode="MODE_SIMPLE_THINK_TIME" thinkTimeRangeEnd=""
+    thinkTimeRangeStart="" uid="195e90ab-b3c1-40dc-8719-b8d5abfef062">
+    <embedded-action>0cea49f5-e0ce-40c5-b64d-7be21642adbc</embedded-action>
+    <screenshotFileDescription>recorded-screenshots/sc_435eacc2-2921-437e-bc73-9a1d560d3aa1.jpg</screenshotFileDescription>
+</http-page>
+<http-action actionType="1" contentType="text/html;charset=UTF-8"
+    extractorInjectPathPolicy="2" extractorPathPolicy="1"
+    followRedirects="false" generatedByClient="false"
+    linkExtractorSeveralMatchOccurrence="1"
+    linkExtractorSeveralMatchPolicy="1" linkExtractorType="6"
+    method="GET" name="/actions/Catalog.action"
+    path="/actions/Catalog.action" postType="6"
+    recordedArtifactZipFileName="team/vus/@s01_@petstore_@order_@baseline_@value@parameter@randomization/%resources%/recorded-artifacts/195e90ab-b3c1-40dc-8719-b8d5abfef062.zip"
+    recordedResponseCode="200" responseSize="4906"
+    serverUid="petstore.octoperf.com" slaProfileEnabled="false"
+    uid="0cea49f5-e0ce-40c5-b64d-7be21642adbc" useKeepAlive="false">
+    <responsePageFileDescription>recorded-responses/res_3d8290a5-6bf5-499f-983e-39047526ba52.html</responsePageFileDescription>
+    <requestContentFileDescription>recorded-requests/req_3d8290a5-6bf5-499f-983e-39047526ba52.txt</requestContentFileDescription>
+    <header name="sec-fetch-mode" value="navigate"/>
+    <header name="te" value="trailers"/>
+    <header name="referer" value="https://petstore.octoperf.com/actions/Order.action?newOrder=&amp;confirmed=true"/>
+    <header name="sec-fetch-site" value="same-origin"/>
+    <header name="cookie" value="JSESSIONID=${c_JSESSIONID1}"/>
+    <header name="accept-language" value="en-US,en;q=0.5"/>
+    <header name="upgrade-insecure-requests" value="1"/>
+    <header name="priority" value="u=0, i"/>
+    <header name="sec-fetch-user" value="?1"/>
+    <header name="accept-encoding" value="gzip, deflate, br, zstd"/>
+    <header name="sec-fetch-dest" value="document"/>
+    <header name="accept" value="text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"/>
+    <header name="user-agent" value="Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:146.0) Gecko/20100101 Firefox/146.0"/>
+    <responseHeaders>HTTP/2.0 200&#xd;
+date: Thu, 15 Jan 2026 06:41:41 GMT&#xd;
+content-type: text/html;charset=UTF-8&#xd;
+content-length: 4906&#xd;
+content-language: en-US&#xd;
+strict-transport-security: max-age=31536000; includeSubDomains; preload</responseHeaders>
+    <record-html-infos extractorRegExp="false" htmlType="0"/>
+</http-action>

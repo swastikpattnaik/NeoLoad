@@ -1,0 +1,8 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="HomePage" pacingEnd="0" pacingMode="MODE_PACING_SIMPLE"
+    pacingStart="0" pacingValue="10" slaProfileEnabled="false"
+    uid="3fed27ba-38d7-4625-ab0f-a28e8aac12e9" weightsEnabled="false">
+    <weighted-embedded-action uid="19d3d8da-1ee7-4e08-b956-1d702cb65cca"/>
+    <weighted-embedded-action uid="d4de0fb2-bc2a-47d7-a8ce-42710dc4730d"/>
+    <weighted-embedded-action uid="0441340a-3491-4da2-89fa-960e23f3ef64"/>
+</basic-logical-action-container>

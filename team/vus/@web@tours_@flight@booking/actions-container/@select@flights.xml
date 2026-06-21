@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="SelectFlights" pacingEnd="0" pacingMode="MODE_PACING_SIMPLE"
+    pacingStart="0" pacingValue="10" slaProfileEnabled="false"
+    uid="9db37c3c-9601-4f74-9582-fbbbd27ab1dd" weightsEnabled="false">
+    <weighted-embedded-action uid="db60f695-3cfa-4f5c-ba62-7b4a7dd4cb43"/>
+</basic-logical-action-container>

@@ -1,0 +1,34 @@
+<virtual-user errorPolicy="DO_NOTHING"
+    failedAssertionPolicy="DO_NOTHING" slaProfileEnabled="false"
+    type="LEGACY" uid="WebTours_FlightBooking">
+    <init-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed once when the Virtual User starts.</description>
+    </init-container>
+    <actions-container clearUserIterationDataMode="AUTO"
+        element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements repeated until the Virtual User stops.</description>
+        <weighted-embedded-action uid="9940879d-df11-4452-8879-daa7824addb5"/>
+        <weighted-embedded-action uid="514a361b-be3b-4a3a-9284-121a58d692b4"/>
+        <weighted-embedded-action uid="05dc4140-b25f-4f23-85a4-4b63a232d0d1"/>
+        <weighted-embedded-action uid="8c867c3d-6cb1-44b4-9343-1edfd3b18538"/>
+        <weighted-embedded-action uid="8b1874b7-3492-4ef4-9d10-f8ff8f757f7a"/>
+        <weighted-embedded-action uid="9db37c3c-9601-4f74-9582-fbbbd27ab1dd"/>
+        <weighted-embedded-action uid="83f58158-2d92-4da6-82b5-74e8c49bc4a8"/>
+        <weighted-embedded-action uid="2d26f6c1-7f15-4dce-9252-658793841aa3"/>
+        <weighted-embedded-action uid="e53881af-ffd7-452f-85ba-024961a3b5e1"/>
+        <weighted-embedded-action uid="3fed27ba-38d7-4625-ab0f-a28e8aac12e9"/>
+        <weighted-embedded-action uid="4da12624-b01b-4fcb-95ca-d239c86fb303"/>
+    </actions-container>
+    <end-container element-number="1" execution-type="0" pacingEnd="0"
+        pacingMode="MODE_NO_PACING" pacingStart="0" pacingValue="0"
+        slaProfileEnabled="false" weightsEnabled="false">
+        <description>Elements executed before the Virtual User stops.</description>
+    </end-container>
+    <thinktime-policy thinkTimeMode="MODE_SIMPLE_THINK_TIME"
+        thinktimeFactorValue="100" thinktimePolicy="1"
+        thinktimeRangeValue="0" thinktimeValue="10000"/>
+</virtual-user>

@@ -1,0 +1,6 @@
+<basic-logical-action-container element-number="1" execution-type="0"
+    name="ClickSignin" pacingEnd="0" pacingMode="MODE_NO_PACING"
+    pacingStart="0" pacingValue="0" slaProfileEnabled="false"
+    uid="ced7cd72-56ba-4590-81f4-efc2e2916104" weightsEnabled="false">
+    <weighted-embedded-action uid="17e2cc45-b1f3-41ee-8281-8747967ed31e"/>
+</basic-logical-action-container>

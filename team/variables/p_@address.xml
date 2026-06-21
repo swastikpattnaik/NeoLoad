@@ -1,0 +1,5 @@
+<variable-file delimiters="," filename="variables/AddressList.txt" name="p_Address" offset="1" order="2" policy="5" range="2" uid="99810a51-3631-4f52-bb68-2c398e14092b" useFirstLine="true" whenOutOfValues="CYCLE_VALUES">
+<column name="City" number="0"/>
+<column name="Country" number="2"/>
+<column name="State" number="1"/>
+</variable-file>
